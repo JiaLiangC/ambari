@@ -21,6 +21,10 @@ and commands. Runtime records come from one fresh Rocky Linux 9 test deployment
 with all three fix sets applied together. The isolated branch tests and combined
 runtime results must be interpreted separately.
 
+[CI follow-up](ci-follow-up.md) documents the license-gate failures and the
+shared-temporary-directory race encountered by concurrent Jenkins builds,
+including public logs, timestamps, fixes, and regression commands.
+
 ## Before/after records
 
 - [Duplicate yarn-env initialization failure](installation/install-fresh-cluster-receipt.json) and [corrected ownership](installation/mapreduce-config-ownership-after.json).
