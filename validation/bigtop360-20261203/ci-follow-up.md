@@ -196,7 +196,10 @@ was triggered for the new PR head.
 
 - [PR 4278 build 2](https://ci-hadoop.apache.org/job/Ambari/job/Ambari-PreCommit-GitHub-PR/job/PR-4278/2/): **SUCCESS**, head `d61f1f550683f401e013782b77c13733766769e4`.
 - [PR 4280 build 3](https://ci-hadoop.apache.org/job/Ambari/job/Ambari-PreCommit-GitHub-PR/job/PR-4280/3/): **SUCCESS**, head `06d0db9e9c5cfa36f49025cc9d859716fd7db0c2`.
-- PR 4279 build 4 remains pending at the time of this record.
+- [PR 4279 build 4](https://ci-hadoop.apache.org/job/Ambari/job/Ambari-PreCommit-GitHub-PR/job/PR-4279/4/): **SUCCESS**, head `8987769b7ac58a865f76aff20065889afa8b65f9`.
+
+Authenticated GitHub status queries independently confirmed
+`continuous-integration/jenkins/pr-merge=success` on all three exact heads.
 
 ## Status boundary
 
