@@ -109,6 +109,55 @@ dependencies and the required working directory. It failed on missing modules
 successful full-suite validation. Jenkins uses its prepared Python environment
 and remains the source of the complete pipeline result.
 
+Jenkins [PR 4280 build 3](https://ci-hadoop.apache.org/job/Ambari/job/Ambari-PreCommit-GitHub-PR/job/PR-4280/3/console)
+then passed the complete Server Python stage: **1497 tests, zero errors and
+zero failures**, using an isolated `/tmp/ambari-test-*` root. The overlapping
+4278/4280 builds ran on agent `hadoop53`.
+
+## Corrupt shared Maven cache on the frontend agent
+
+[PR 4279 build 1](https://ci-hadoop.apache.org/job/Ambari/job/Ambari-PreCommit-GitHub-PR/job/PR-4279/1/console)
+passed the Python and Java stages, but its Ambari React UI branch failed on
+agent `hadoop6` while initializing frontend-maven-plugin 1.11.0:
+
+```text
+Non-readable POM /home/jenkins/.m2/repository/com/fasterxml/jackson/jackson-parent/2.9.1.2/jackson-parent-2.9.1.2.pom:
+input contained no data
+...
+A required class was missing while executing
+com.github.eirslett:frontend-maven-plugin:1.11.0:install-node-and-npm:
+com/fasterxml/jackson/annotation/JsonView
+```
+
+The invalid-parent warning appears repeatedly in the same job, including
+earlier successful Maven stages. This is evidence of a persistent empty
+cached POM rather than a Ranger plugin regression. Missing parent metadata
+prevents Maven from resolving the complete frontend plugin classpath.
+
+An empty commit requested a retry; Jenkins' public rebuild endpoint requires
+authentication even with a valid anonymous crumb. The retry was assigned to
+the same agent. Rather than modifying an administrator-owned cache, commit
+[fc069b7b25](https://github.com/JiaLiangC/ambari/commit/fc069b7b25af946e3348937e1480da9486a1f57c)
+sets `FRONTEND_MAVEN_REPO` to the current workspace's
+`target/frontend-maven-repository` and passes it to all six frontend installer
+invocations. The frontend steps reuse that cache within the job. The Java
+build continues to use the normal shared Maven repository.
+
+Validated locally with the actual failing goal, first against a fresh isolated
+repository and then with Node/npm already installed:
+
+```sh
+mvn -B -Dmaven.repo.local=/path/to/job/frontend-maven-repository \
+  -pl ambari-web \
+  com.github.eirslett:frontend-maven-plugin:1.11.0:install-node-and-npm@install-node-and-npm-react
+```
+
+Both invocations returned `BUILD SUCCESS`; the second reused Node v22.23.1
+and npm 10.9.8. All six Jenkins installer commands passed shell syntax checks,
+and the complete 17-module RAT reactor passed. The job-local cache adds one
+fresh frontend-tool dependency download per clean workspace; it does not
+replace the Java dependency cache or skip any tests.
+
 ## Status boundary
 
 This report records diagnosed failures and focused verification. A passing RAT
