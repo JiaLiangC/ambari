@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "stack_version": "3.3.0",
+  "ranger_version": "2.4.0",
+  "service": "ranger_compat_cluster_hadoop",
+  "policy_id": 13,
+  "cases": [
+    {
+      "schema_version": 1,
+      "operation_id": "hdfs-ranger-allows",
+      "url": "http://node1.rangercompat.apache.org:50070/webhdfs/v1/ranger-enforcement/access.json?op=OPEN&user.name=rgr_allow",
+      "http_status": 200,
+      "location": null,
+      "body": {
+        "marker": "owned-ranger33-enforcement"
+      }
+    },
+    {
+      "schema_version": 1,
+      "operation_id": "hdfs-ranger-denies",
+      "url": "http://node1.rangercompat.apache.org:50070/webhdfs/v1/ranger-enforcement/access.json?op=OPEN&user.name=rgr_deny",
+      "http_status": 403,
+      "location": null,
+      "body": {
+        "RemoteException": {
+          "exception": "AccessControlException",
+          "javaClassName": "org.apache.hadoop.security.AccessControlException",
+          "message": "org.apache.ranger.authorization.hadoop.exceptions.RangerAccessControlException: Permission denied: user=rgr_deny, access=READ, inode=\"/ranger-enforcement/access.json\""
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "operation_id": "hdfs-revoked-allow-is-denied",
+      "url": "http://node1.rangercompat.apache.org:50070/webhdfs/v1/ranger-enforcement/access.json?op=OPEN&user.name=rgr_allow",
+      "http_status": 403,
+      "location": null,
+      "body": {
+        "RemoteException": {
+          "exception": "AccessControlException",
+          "javaClassName": "org.apache.hadoop.security.AccessControlException",
+          "message": "org.apache.ranger.authorization.hadoop.exceptions.RangerAccessControlException: Permission denied: user=rgr_allow, access=READ, inode=\"/ranger-enforcement/access.json\""
+        }
+      }
+    },
+    {
+      "schema_version": 1,
+      "operation_id": "hdfs-restored-allow-succeeds",
+      "url": "http://node1.rangercompat.apache.org:50070/webhdfs/v1/ranger-enforcement/access.json?op=OPEN&user.name=rgr_allow",
+      "http_status": 200,
+      "location": null,
+      "body": {
+        "marker": "owned-ranger33-enforcement"
+      }
+    }
+  ]
+}

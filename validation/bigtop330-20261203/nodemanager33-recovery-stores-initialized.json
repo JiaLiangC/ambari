@@ -1,0 +1,20 @@
+{
+  "node1.rangercompat.apache.org": {
+    "configured_directory": "/var/log/hadoop-yarn/nodemanager/recovery-state",
+    "current_exists": true,
+    "owner": "yarn",
+    "supervised": "true"
+  },
+  "node2.rangercompat.apache.org": {
+    "configured_directory": "/var/log/hadoop-yarn/nodemanager/recovery-state",
+    "current_exists": true,
+    "owner": "yarn",
+    "supervised": "true"
+  },
+  "node3.rangercompat.apache.org": {
+    "configured_directory": "/var/log/hadoop-yarn/nodemanager/recovery-state",
+    "current_exists": true,
+    "owner": "yarn",
+    "supervised": "true"
+  }
+}

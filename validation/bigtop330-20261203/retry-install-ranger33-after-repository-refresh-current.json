@@ -1,0 +1,64 @@
+{
+  "request": {
+    "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/12",
+    "Requests": {
+      "aborted_task_count": 1,
+      "cluster_host_info": "{}",
+      "cluster_name": "ranger_compat_cluster",
+      "completed_task_count": 2,
+      "create_time": 1796291201730,
+      "end_time": 1796291232971,
+      "exclusive": false,
+      "failed_task_count": 1,
+      "id": 12,
+      "inputs": null,
+      "operation_level": null,
+      "progress_percent": 100.0,
+      "queued_task_count": 0,
+      "request_context": "Install uploaded Ranger 2.4 RPMs after verified local repository refresh",
+      "request_schedule": null,
+      "request_status": "FAILED",
+      "resource_filters": [],
+      "start_time": 1796291201741,
+      "task_count": 2,
+      "timed_out_task_count": 0,
+      "type": "INTERNAL_REQUEST",
+      "user_name": "admin"
+    }
+  },
+  "tasks": {
+    "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/12/tasks?fields=Tasks/id,Tasks/request_id,Tasks/status,Tasks/host_name,Tasks/role,Tasks/command,Tasks/exit_code,Tasks/stderr",
+    "items": [
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/12/tasks/77",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.rangercompat.apache.org",
+          "id": 77,
+          "request_id": 12,
+          "role": "RANGER_ADMIN",
+          "stage_id": 0,
+          "status": "FAILED",
+          "stderr": "Traceback (most recent call last):\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.3.0/services/RANGER/package/scripts/ranger_admin.py\", line 369, in <module>\n    RangerAdmin().execute()\n  File \"/usr/lib/ambari-agent/lib/resource_management/libraries/script/script.py\", line 388, in execute\n    method(env)\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.3.0/services/RANGER/package/scripts/ranger_admin.py\", line 41, in install\n    self.install_packages(env)\n  File \"/usr/lib/ambari-agent/lib/resource_management/libraries/script/script.py\", line 970, in install_packages\n    Package(\n  File \"/usr/lib/ambari-agent/lib/resource_management/core/base.py\", line 168, in __init__\n    self.env.run()\n  File \"/usr/lib/ambari-agent/lib/resource_management/core/environment.py\", line 171, in run\n    self.run_action(resource, action)\n  File \"/usr/lib/ambari-agent/lib/resource_management/core/environment.py\", line 137, in run_action\n    provider_action()\n  File \"/usr/lib/ambari-agent/lib/resource_management/core/providers/packaging.py\", line 32, in action_install\n    self._pkg_manager.install_package(package_name, self.__create_context())\n  File \"/usr/lib/ambari-agent/lib/ambari_commons/repo_manager/yum_manager.py\", line 260, in install_package\n    shell.repository_manager_executor(cmd, self.properties, context)\n  File \"/usr/lib/ambari-agent/lib/ambari_commons/shell.py\", line 823, in repository_manager_executor\n    raise RuntimeError(message)\nRuntimeError: Failed to execute command '/usr/bin/yum -y install ambari-infra-solr-client', exited with code '1', message: 'Error: Unable to find a match: ambari-infra-solr-client\n'"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/12/tasks/78",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.rangercompat.apache.org",
+          "id": 78,
+          "request_id": 12,
+          "role": "RANGER_USERSYNC",
+          "stage_id": 0,
+          "status": "ABORTED",
+          "stderr": "Server considered task failed and automatically aborted it"
+        }
+      }
+    ]
+  }
+}

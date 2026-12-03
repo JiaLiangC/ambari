@@ -1,0 +1,293 @@
+{
+  "schema": "uploaded-rpm-inventory/v1",
+  "packages": [
+    {
+      "file": "ranger_3_3_0-admin-2.4.0-1.el8.x86_64.rpm",
+      "header": {
+        "NAME": "ranger_3_3_0-admin",
+        "VERSION": "2.4.0",
+        "RELEASE": "1.el8",
+        "ARCH": "x86_64",
+        "SOURCERPM": "ranger_3_3_0-2.4.0-1.el8.src.rpm",
+        "SIZE": "680343955"
+      },
+      "sha256": "c4ba307256855698783516d48fe45f399df7af4a7fe3416543aa6e46ab14097f",
+      "bytes": 576393060,
+      "requires": [
+        [
+          "/bin/sh",
+          "",
+          ""
+        ],
+        [
+          "/bin/sh",
+          "",
+          ""
+        ],
+        [
+          "/bin/sh",
+          "",
+          ""
+        ],
+        [
+          "/sbin/chkconfig",
+          "",
+          ""
+        ],
+        [
+          "/sbin/service",
+          "",
+          ""
+        ],
+        [
+          "/usr/sbin/useradd",
+          "",
+          ""
+        ],
+        [
+          "/usr/sbin/usermod",
+          "",
+          ""
+        ],
+        [
+          "coreutils",
+          "",
+          ""
+        ],
+        [
+          "postgresql-jdbc",
+          "",
+          ""
+        ],
+        [
+          "postgresql-server",
+          ">=",
+          "8.1"
+        ],
+        [
+          "psmisc",
+          "",
+          ""
+        ],
+        [
+          "rpmlib(CompressedFileNames)",
+          "<=",
+          "3.0.4-1"
+        ],
+        [
+          "rpmlib(FileDigests)",
+          "<=",
+          "4.6.0-1"
+        ],
+        [
+          "rpmlib(PayloadFilesHavePrefix)",
+          "<=",
+          "4.0-1"
+        ],
+        [
+          "rpmlib(PayloadIsXz)",
+          "<=",
+          "5.2-1"
+        ]
+      ],
+      "provides": [
+        [
+          "config(ranger_3_3_0-admin)",
+          "2.4.0-1.el8"
+        ],
+        [
+          "ranger_3_3_0-admin",
+          "2.4.0-1.el8"
+        ],
+        [
+          "ranger_3_3_0-admin(x86-64)",
+          "2.4.0-1.el8"
+        ]
+      ]
+    },
+    {
+      "file": "ranger_3_3_0-hdfs-plugin-2.4.0-1.el8.x86_64.rpm",
+      "header": {
+        "NAME": "ranger_3_3_0-hdfs-plugin",
+        "VERSION": "2.4.0",
+        "RELEASE": "1.el8",
+        "ARCH": "x86_64",
+        "SOURCERPM": "ranger_3_3_0-2.4.0-1.el8.src.rpm",
+        "SIZE": "98886447"
+      },
+      "sha256": "e97f7f094b4dd4f35068baa970717a341d7710ff85115fb8caeeab0e107ed8fe",
+      "bytes": 89426232,
+      "requires": [
+        [
+          "rpmlib(CompressedFileNames)",
+          "<=",
+          "3.0.4-1"
+        ],
+        [
+          "rpmlib(FileDigests)",
+          "<=",
+          "4.6.0-1"
+        ],
+        [
+          "rpmlib(PayloadFilesHavePrefix)",
+          "<=",
+          "4.0-1"
+        ],
+        [
+          "rpmlib(PayloadIsXz)",
+          "<=",
+          "5.2-1"
+        ]
+      ],
+      "provides": [
+        [
+          "ranger_3_3_0-hdfs-plugin",
+          "2.4.0-1.el8"
+        ],
+        [
+          "ranger_3_3_0-hdfs-plugin(x86-64)",
+          "2.4.0-1.el8"
+        ]
+      ]
+    },
+    {
+      "file": "ranger_3_3_0-hive-plugin-2.4.0-1.el8.x86_64.rpm",
+      "header": {
+        "NAME": "ranger_3_3_0-hive-plugin",
+        "VERSION": "2.4.0",
+        "RELEASE": "1.el8",
+        "ARCH": "x86_64",
+        "SOURCERPM": "ranger_3_3_0-2.4.0-1.el8.src.rpm",
+        "SIZE": "69057165"
+      },
+      "sha256": "99651dff30b9ab0944846109eebfd6c591f796356aa6f932ce474a8e60ba6762",
+      "bytes": 62396344,
+      "requires": [
+        [
+          "rpmlib(CompressedFileNames)",
+          "<=",
+          "3.0.4-1"
+        ],
+        [
+          "rpmlib(FileDigests)",
+          "<=",
+          "4.6.0-1"
+        ],
+        [
+          "rpmlib(PayloadFilesHavePrefix)",
+          "<=",
+          "4.0-1"
+        ],
+        [
+          "rpmlib(PayloadIsXz)",
+          "<=",
+          "5.2-1"
+        ]
+      ],
+      "provides": [
+        [
+          "ranger_3_3_0-hive-plugin",
+          "2.4.0-1.el8"
+        ],
+        [
+          "ranger_3_3_0-hive-plugin(x86-64)",
+          "2.4.0-1.el8"
+        ]
+      ]
+    },
+    {
+      "file": "ranger_3_3_0-usersync-2.4.0-1.el8.x86_64.rpm",
+      "header": {
+        "NAME": "ranger_3_3_0-usersync",
+        "VERSION": "2.4.0",
+        "RELEASE": "1.el8",
+        "ARCH": "x86_64",
+        "SOURCERPM": "ranger_3_3_0-2.4.0-1.el8.src.rpm",
+        "SIZE": "25526662"
+      },
+      "sha256": "b2b4af7153303204ef4d944bcf6f05967561275854fe57988a11c14ee6a317de",
+      "bytes": 22559928,
+      "requires": [
+        [
+          "/bin/sh",
+          "",
+          ""
+        ],
+        [
+          "/bin/sh",
+          "",
+          ""
+        ],
+        [
+          "/bin/sh",
+          "",
+          ""
+        ],
+        [
+          "/sbin/chkconfig",
+          "",
+          ""
+        ],
+        [
+          "/sbin/service",
+          "",
+          ""
+        ],
+        [
+          "/usr/sbin/useradd",
+          "",
+          ""
+        ],
+        [
+          "/usr/sbin/usermod",
+          "",
+          ""
+        ],
+        [
+          "coreutils",
+          "",
+          ""
+        ],
+        [
+          "psmisc",
+          "",
+          ""
+        ],
+        [
+          "rpmlib(CompressedFileNames)",
+          "<=",
+          "3.0.4-1"
+        ],
+        [
+          "rpmlib(FileDigests)",
+          "<=",
+          "4.6.0-1"
+        ],
+        [
+          "rpmlib(PayloadFilesHavePrefix)",
+          "<=",
+          "4.0-1"
+        ],
+        [
+          "rpmlib(PayloadIsXz)",
+          "<=",
+          "5.2-1"
+        ]
+      ],
+      "provides": [
+        [
+          "config(ranger_3_3_0-usersync)",
+          "2.4.0-1.el8"
+        ],
+        [
+          "ranger_3_3_0-usersync",
+          "2.4.0-1.el8"
+        ],
+        [
+          "ranger_3_3_0-usersync(x86-64)",
+          "2.4.0-1.el8"
+        ]
+      ]
+    }
+  ]
+}

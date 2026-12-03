@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "schema_version": 1,
+  "webhdfs": {
+    "http_status": 401,
+    "authentication_scheme": "Negotiate"
+  },
+  "hive_sasl": {
+    "offered_mechanism": "PLAIN",
+    "response_status": 3,
+    "response_enum": "BAD",
+    "diagnostic": "Unsupported mechanism type PLAIN",
+    "credentials_sent": false
+  }
+}

@@ -1,0 +1,971 @@
+{
+  "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts?fields=Alert/definition_name,Alert/state,Alert/text,Alert/host_name,Alert/latest_timestamp",
+  "items": [
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/58",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 49,
+        "definition_name": "ambari_server_stale_alerts",
+        "host_name": null,
+        "id": 58,
+        "latest_timestamp": 1796294465170,
+        "service_name": "AMBARI",
+        "state": "OK",
+        "text": "All alerts have run within their time intervals."
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/59",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 48,
+        "definition_name": "ambari_server_component_version",
+        "host_name": null,
+        "id": 59,
+        "latest_timestamp": 1796294465165,
+        "service_name": "AMBARI",
+        "state": "OK",
+        "text": "All components are reporting their expected versions."
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/60",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 47,
+        "definition_name": "ambari_server_performance",
+        "host_name": null,
+        "id": 60,
+        "latest_timestamp": 1796294465236,
+        "service_name": "AMBARI",
+        "state": "OK",
+        "text": "Performance Overview:\n  Database Access (Request By Status): 0ms (OK)\n  Database Access (Task Status Aggregation): 2ms (OK)\n  REST API (Cluster): 7ms (OK)"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/13",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 14,
+        "definition_name": "datanode_process_percent",
+        "host_name": null,
+        "id": 13,
+        "latest_timestamp": 1796293119106,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "affected: [0], total: [3]"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/42",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 3,
+        "definition_name": "datanode_storage_percent",
+        "host_name": null,
+        "id": 42,
+        "latest_timestamp": 1796294206100,
+        "service_name": "HDFS",
+        "state": "CRITICAL",
+        "text": "affected: [3], total: [3]"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/16",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 27,
+        "definition_name": "yarn_nodemanager_webui_percent",
+        "host_name": null,
+        "id": 16,
+        "latest_timestamp": 1796294146094,
+        "service_name": "YARN",
+        "state": "OK",
+        "text": "affected: [0], total: [3]"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/15",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 38,
+        "definition_name": "zookeeper_server_process_percent",
+        "host_name": null,
+        "id": 15,
+        "latest_timestamp": 1796293119106,
+        "service_name": "ZOOKEEPER",
+        "state": "OK",
+        "text": "affected: [0], total: [3]"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/1",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 43,
+        "definition_name": "ambari_agent_ulimit",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 1,
+        "latest_timestamp": 1796294135444,
+        "service_name": "AMBARI",
+        "state": "OK",
+        "text": "Ulimit for open files (-n) is 1024"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/4",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 45,
+        "definition_name": "ambari_agent_disk_usage",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 4,
+        "latest_timestamp": 1796294135446,
+        "service_name": "AMBARI",
+        "state": "CRITICAL",
+        "text": "Capacity Used: [93.40%, 917.4 GB], Capacity Total: [982.2 GB], path=/usr/bigtop"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/48",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 46,
+        "definition_name": "ambari_server_agent_heartbeat",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 48,
+        "latest_timestamp": 1796294465123,
+        "service_name": "AMBARI",
+        "state": "OK",
+        "text": "node1.rangercompat.apache.org is healthy"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/55",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 44,
+        "definition_name": "ambari_agent_version_select",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 55,
+        "latest_timestamp": 1796294375464,
+        "service_name": "AMBARI",
+        "state": "OK",
+        "text": "distro-select \nreported the following versions: 3.3.0"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/8",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 20,
+        "definition_name": "datanode_webui",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 8,
+        "latest_timestamp": 1796294195552,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "HTTP 200 response in 0.000s"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/12",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 13,
+        "definition_name": "datanode_process",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 12,
+        "latest_timestamp": 1796294135523,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "TCP OK - 0.000s response on port 1019"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/18",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 19,
+        "definition_name": "namenode_webui",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 18,
+        "latest_timestamp": 1796294135916,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "HTTP 200 response in 0.000s"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/20",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 18,
+        "definition_name": "namenode_last_checkpoint",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 20,
+        "latest_timestamp": 1796294435834,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "Last Checkpoint: [1 hours, 37 minutes, 2731 transactions]"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/21",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 6,
+        "definition_name": "upgrade_finalized_state",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 21,
+        "latest_timestamp": 1796294136006,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "HDFS cluster is not in the upgrade state"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/23",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 8,
+        "definition_name": "datanode_health_summary",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 23,
+        "latest_timestamp": 1796294136110,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "All 3 DataNode(s) are healthy"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/32",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 10,
+        "definition_name": "datanode_unmounted_data_dir",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 32,
+        "latest_timestamp": 1796294195454,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "The following data dir(s) are valid:\n/data/volume1/hadoop/hdfs/data"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/33",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 7,
+        "definition_name": "datanode_heap_usage",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 33,
+        "latest_timestamp": 1796294435602,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "Used Heap:[6%, 32.10772 MB], Max Heap: 512.0 MB"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/34",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 21,
+        "definition_name": "datanode_storage",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 34,
+        "latest_timestamp": 1796294435596,
+        "service_name": "HDFS",
+        "state": "CRITICAL",
+        "text": "Remaining Capacity:[14441773464], Total Capacity:[98% Used, 859460023296]"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/36",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 16,
+        "definition_name": "namenode_hdfs_capacity_utilization",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 36,
+        "latest_timestamp": 1796294435690,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "Capacity Used:[0%, 19214543], Capacity Remaining:[43326381256]"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/38",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 17,
+        "definition_name": "namenode_rpc_latency",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 38,
+        "latest_timestamp": 1796294195852,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "Average Queue Time:[0.0], Average Processing Time:[0.0]"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/40",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 4,
+        "definition_name": "namenode_hdfs_pending_deletion_blocks",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 40,
+        "latest_timestamp": 1796294195956,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "Pending Deletion Blocks:[0]"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/41",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 15,
+        "definition_name": "namenode_hdfs_blocks_health",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 41,
+        "latest_timestamp": 1796294435913,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "Total Blocks:[170], Missing Blocks:[0]"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/53",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 1,
+        "definition_name": "namenode_cpu",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 53,
+        "latest_timestamp": 1796294375695,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "20 CPU, load 0.0%"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/61",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 50,
+        "definition_name": "ranger_admin_process",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 61,
+        "latest_timestamp": 1796294136233,
+        "service_name": "RANGER",
+        "state": "OK",
+        "text": "HTTP 200 response in 0.000s"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/62",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 52,
+        "definition_name": "ranger_usersync_process",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 62,
+        "latest_timestamp": 1796294136234,
+        "service_name": "RANGER",
+        "state": "OK",
+        "text": "TCP OK - 0.000s response on port 5151"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/107",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 51,
+        "definition_name": "ranger_admin_password_check",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 107,
+        "latest_timestamp": 1796292878590,
+        "service_name": "RANGER",
+        "state": "WARNING",
+        "text": "Ranger Admin service is not reachable, please restart the service"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/6",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 33,
+        "definition_name": "yarn_nodemanager_webui",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 6,
+        "latest_timestamp": 1796294135581,
+        "service_name": "YARN",
+        "state": "OK",
+        "text": "HTTP 200 response in 0.000s"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/10",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 28,
+        "definition_name": "yarn_nodemanager_health",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 10,
+        "latest_timestamp": 1796294135522,
+        "service_name": "YARN",
+        "state": "OK",
+        "text": "NodeManager Healthy"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/14",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 29,
+        "definition_name": "yarn_resourcemanager_webui",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 14,
+        "latest_timestamp": 1796294135681,
+        "service_name": "YARN",
+        "state": "OK",
+        "text": "HTTP 200 response in 0.000s"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/17",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 35,
+        "definition_name": "yarn_timeline_reader_webui",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 17,
+        "latest_timestamp": 1796294195754,
+        "service_name": "YARN",
+        "state": "OK",
+        "text": "HTTP 200 response in 0.000s"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/19",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 36,
+        "definition_name": "nodemanager_health_summary",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 19,
+        "latest_timestamp": 1796294135606,
+        "service_name": "YARN",
+        "state": "OK",
+        "text": "All NodeManagers are healthy"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/51",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 34,
+        "definition_name": "yarn_resourcemanager_rpc_latency",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 51,
+        "latest_timestamp": 1796294375613,
+        "service_name": "YARN",
+        "state": "OK",
+        "text": "Average Queue Time:[0.0], Average Processing Time:[0.0]"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/52",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 31,
+        "definition_name": "yarn_resourcemanager_cpu",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 52,
+        "latest_timestamp": 1796294375690,
+        "service_name": "YARN",
+        "state": "OK",
+        "text": "20 CPU, load 0.0%"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/54",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 32,
+        "definition_name": "ats_hbase",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 54,
+        "latest_timestamp": 1796294375623,
+        "service_name": "YARN",
+        "state": "OK",
+        "text": "ATS embedded HBase is running on node1.rangercompat.apache.org"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/22",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 39,
+        "definition_name": "zookeeper_server_process",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 22,
+        "latest_timestamp": 1796294136112,
+        "service_name": "ZOOKEEPER",
+        "state": "OK",
+        "text": "TCP OK - 0.000s response on port 2181"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/47",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 46,
+        "definition_name": "ambari_server_agent_heartbeat",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 47,
+        "latest_timestamp": 1796294465123,
+        "service_name": "AMBARI",
+        "state": "OK",
+        "text": "node2.rangercompat.apache.org is healthy"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/101",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 43,
+        "definition_name": "ambari_agent_ulimit",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 101,
+        "latest_timestamp": 1796294138274,
+        "service_name": "AMBARI",
+        "state": "OK",
+        "text": "Ulimit for open files (-n) is 1024"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/102",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 45,
+        "definition_name": "ambari_agent_disk_usage",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 102,
+        "latest_timestamp": 1796294138275,
+        "service_name": "AMBARI",
+        "state": "CRITICAL",
+        "text": "Capacity Used: [93.40%, 917.4 GB], Capacity Total: [982.2 GB], path=/usr/bigtop"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/105",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 44,
+        "definition_name": "ambari_agent_version_select",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 105,
+        "latest_timestamp": 1796294378268,
+        "service_name": "AMBARI",
+        "state": "OK",
+        "text": "distro-select \nreported the following versions: 3.3.0"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/25",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 2,
+        "definition_name": "secondary_namenode_process",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 25,
+        "latest_timestamp": 1796294138272,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "HTTP 200 response in 0.000s"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/27",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 13,
+        "definition_name": "datanode_process",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 27,
+        "latest_timestamp": 1796294138274,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "TCP OK - 0.000s response on port 1019"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/28",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 20,
+        "definition_name": "datanode_webui",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 28,
+        "latest_timestamp": 1796294138438,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "HTTP 200 response in 0.000s"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/43",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 10,
+        "definition_name": "datanode_unmounted_data_dir",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 43,
+        "latest_timestamp": 1796294198252,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "The following data dir(s) are valid:\n/data/volume1/hadoop/hdfs/data"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/44",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 7,
+        "definition_name": "datanode_heap_usage",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 44,
+        "latest_timestamp": 1796294438301,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "Used Heap:[11%, 58.39926 MB], Max Heap: 512.0 MB"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/45",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 21,
+        "definition_name": "datanode_storage",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 45,
+        "latest_timestamp": 1796294438309,
+        "service_name": "HDFS",
+        "state": "CRITICAL",
+        "text": "Remaining Capacity:[14441376152], Total Capacity:[98% Used, 859460023296]"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/29",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 24,
+        "definition_name": "mapreduce_history_server_webui",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 29,
+        "latest_timestamp": 1796294138446,
+        "service_name": "MAPREDUCE2",
+        "state": "OK",
+        "text": "HTTP 200 response in 0.000s"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/56",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 25,
+        "definition_name": "mapreduce_history_server_rpc_latency",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 56,
+        "latest_timestamp": 1796294378337,
+        "service_name": "MAPREDUCE2",
+        "state": "OK",
+        "text": "Average Queue Time:[0.0], Average Processing Time:[0.0]"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/57",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 26,
+        "definition_name": "mapreduce_history_server_cpu",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 57,
+        "latest_timestamp": 1796294378384,
+        "service_name": "MAPREDUCE2",
+        "state": "OK",
+        "text": "20 CPU, load 50.0%"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/24",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 33,
+        "definition_name": "yarn_nodemanager_webui",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 24,
+        "latest_timestamp": 1796294138285,
+        "service_name": "YARN",
+        "state": "OK",
+        "text": "HTTP 200 response in 0.000s"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/26",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 37,
+        "definition_name": "yarn_app_timeline_server_webui",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 26,
+        "latest_timestamp": 1796294138296,
+        "service_name": "YARN",
+        "state": "OK",
+        "text": "HTTP 200 response in 0.000s"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/31",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 28,
+        "definition_name": "yarn_nodemanager_health",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 31,
+        "latest_timestamp": 1796294138398,
+        "service_name": "YARN",
+        "state": "OK",
+        "text": "NodeManager Healthy"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/30",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 39,
+        "definition_name": "zookeeper_server_process",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 30,
+        "latest_timestamp": 1796294138274,
+        "service_name": "ZOOKEEPER",
+        "state": "OK",
+        "text": "TCP OK - 0.000s response on port 2181"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/46",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 46,
+        "definition_name": "ambari_server_agent_heartbeat",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 46,
+        "latest_timestamp": 1796294465123,
+        "service_name": "AMBARI",
+        "state": "OK",
+        "text": "node3.rangercompat.apache.org is healthy"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/103",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 43,
+        "definition_name": "ambari_agent_ulimit",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 103,
+        "latest_timestamp": 1796294141085,
+        "service_name": "AMBARI",
+        "state": "OK",
+        "text": "Ulimit for open files (-n) is 1024"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/104",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 45,
+        "definition_name": "ambari_agent_disk_usage",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 104,
+        "latest_timestamp": 1796294141091,
+        "service_name": "AMBARI",
+        "state": "CRITICAL",
+        "text": "Capacity Used: [93.40%, 917.4 GB], Capacity Total: [982.2 GB], path=/usr/bigtop"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/106",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 44,
+        "definition_name": "ambari_agent_version_select",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 106,
+        "latest_timestamp": 1796294381106,
+        "service_name": "AMBARI",
+        "state": "OK",
+        "text": "distro-select \nreported the following versions: 3.3.0"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/2",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 20,
+        "definition_name": "datanode_webui",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 2,
+        "latest_timestamp": 1796294141214,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "HTTP 200 response in 0.000s"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/3",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 13,
+        "definition_name": "datanode_process",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 3,
+        "latest_timestamp": 1796294141086,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "TCP OK - 0.000s response on port 1019"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/35",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 10,
+        "definition_name": "datanode_unmounted_data_dir",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 35,
+        "latest_timestamp": 1796294201093,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "The following data dir(s) are valid:\n/data/volume1/hadoop/hdfs/data"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/37",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 7,
+        "definition_name": "datanode_heap_usage",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 37,
+        "latest_timestamp": 1796294441155,
+        "service_name": "HDFS",
+        "state": "OK",
+        "text": "Used Heap:[11%, 56.433662 MB], Max Heap: 512.0 MB"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/39",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 21,
+        "definition_name": "datanode_storage",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 39,
+        "latest_timestamp": 1796294441227,
+        "service_name": "HDFS",
+        "state": "CRITICAL",
+        "text": "Remaining Capacity:[14441056664], Total Capacity:[98% Used, 859460023296]"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/9",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 41,
+        "definition_name": "hive_sys_db_status",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 9,
+        "latest_timestamp": 1796294141084,
+        "service_name": "HIVE",
+        "state": "OK",
+        "text": "OK - Sys DB and Information Schema created"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/49",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 40,
+        "definition_name": "hive_metastore_process",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 49,
+        "latest_timestamp": 1796294441087,
+        "service_name": "HIVE",
+        "state": "OK",
+        "text": "Metastore TCP OK - connection completed in 0.000s"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/50",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 42,
+        "definition_name": "hive_server_process",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 50,
+        "latest_timestamp": 1796294442919,
+        "service_name": "HIVE",
+        "state": "OK",
+        "text": "HiveServer2 OK - query completed in 1.826s on port 10000"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/7",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 33,
+        "definition_name": "yarn_nodemanager_webui",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 7,
+        "latest_timestamp": 1796294141199,
+        "service_name": "YARN",
+        "state": "OK",
+        "text": "HTTP 200 response in 0.000s"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/11",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 28,
+        "definition_name": "yarn_nodemanager_health",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 11,
+        "latest_timestamp": 1796294141165,
+        "service_name": "YARN",
+        "state": "OK",
+        "text": "NodeManager Healthy"
+      }
+    },
+    {
+      "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/alerts/5",
+      "Alert": {
+        "cluster_name": "ranger_compat_cluster",
+        "definition_id": 39,
+        "definition_name": "zookeeper_server_process",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 5,
+        "latest_timestamp": 1796294141084,
+        "service_name": "ZOOKEEPER",
+        "state": "OK",
+        "text": "TCP OK - 0.000s response on port 2181"
+      }
+    }
+  ]
+}

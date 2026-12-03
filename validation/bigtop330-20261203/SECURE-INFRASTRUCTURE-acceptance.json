@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "hdfs_live_nodes": [
+    "node1.rangercompat.apache.org:1019",
+    "node3.rangercompat.apache.org:1019",
+    "node2.rangercompat.apache.org:1019"
+  ],
+  "yarn_nodes": [
+    {
+      "id": "node3.rangercompat.apache.org:45454",
+      "state": "RUNNING"
+    },
+    {
+      "id": "node2.rangercompat.apache.org:45454",
+      "state": "RUNNING"
+    },
+    {
+      "id": "node1.rangercompat.apache.org:45454",
+      "state": "RUNNING"
+    }
+  ]
+}

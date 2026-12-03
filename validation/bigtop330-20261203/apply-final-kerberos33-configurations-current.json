@@ -1,0 +1,405 @@
+{
+  "request": {
+    "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27",
+    "Requests": {
+      "aborted_task_count": 0,
+      "cluster_host_info": "{}",
+      "cluster_name": "ranger_compat_cluster",
+      "completed_task_count": 19,
+      "create_time": 1796294637763,
+      "end_time": 1796294719632,
+      "exclusive": false,
+      "failed_task_count": 0,
+      "id": 27,
+      "inputs": "{\"HAS_RESOURCE_FILTERS\":\"true\"}",
+      "operation_level": null,
+      "progress_percent": 100.0,
+      "queued_task_count": 0,
+      "request_context": "Apply accepted BIGTOP 3.3 Kerberos/Ranger configuration with normal component and client lifecycle actions",
+      "request_schedule": null,
+      "request_status": "COMPLETED",
+      "resource_filters": [
+        {
+          "service_name": "MAPREDUCE2",
+          "component_name": "MAPREDUCE2_CLIENT",
+          "hosts": [
+            "node1.rangercompat.apache.org",
+            "node2.rangercompat.apache.org",
+            "node3.rangercompat.apache.org"
+          ]
+        },
+        {
+          "service_name": "YARN",
+          "component_name": "TIMELINE_READER",
+          "hosts": [
+            "node1.rangercompat.apache.org"
+          ]
+        },
+        {
+          "service_name": "HIVE",
+          "component_name": "HCAT",
+          "hosts": [
+            "node1.rangercompat.apache.org",
+            "node2.rangercompat.apache.org",
+            "node3.rangercompat.apache.org"
+          ]
+        },
+        {
+          "service_name": "HIVE",
+          "component_name": "HIVE_METASTORE",
+          "hosts": [
+            "node3.rangercompat.apache.org"
+          ]
+        },
+        {
+          "service_name": "MAPREDUCE2",
+          "component_name": "HISTORYSERVER",
+          "hosts": [
+            "node2.rangercompat.apache.org"
+          ]
+        },
+        {
+          "service_name": "YARN",
+          "component_name": "RESOURCEMANAGER",
+          "hosts": [
+            "node1.rangercompat.apache.org"
+          ]
+        },
+        {
+          "service_name": "YARN",
+          "component_name": "YARN_CLIENT",
+          "hosts": [
+            "node1.rangercompat.apache.org",
+            "node2.rangercompat.apache.org",
+            "node3.rangercompat.apache.org"
+          ]
+        },
+        {
+          "service_name": "YARN",
+          "component_name": "APP_TIMELINE_SERVER",
+          "hosts": [
+            "node2.rangercompat.apache.org"
+          ]
+        },
+        {
+          "service_name": "HIVE",
+          "component_name": "HIVE_SERVER",
+          "hosts": [
+            "node3.rangercompat.apache.org"
+          ]
+        },
+        {
+          "service_name": "HIVE",
+          "component_name": "HIVE_CLIENT",
+          "hosts": [
+            "node1.rangercompat.apache.org",
+            "node2.rangercompat.apache.org",
+            "node3.rangercompat.apache.org"
+          ]
+        },
+        {
+          "service_name": "HIVE",
+          "component_name": "WEBHCAT_SERVER",
+          "hosts": [
+            "node3.rangercompat.apache.org"
+          ]
+        }
+      ],
+      "start_time": 1796294637781,
+      "task_count": 19,
+      "timed_out_task_count": 0,
+      "type": "COMMAND",
+      "user_name": "admin"
+    }
+  },
+  "tasks": {
+    "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks?fields=Tasks/id,Tasks/request_id,Tasks/status,Tasks/host_name,Tasks/role,Tasks/command,Tasks/exit_code,Tasks/stderr",
+    "items": [
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/199",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node1.rangercompat.apache.org",
+          "id": 199,
+          "request_id": 27,
+          "role": "HCAT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/200",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node1.rangercompat.apache.org",
+          "id": 200,
+          "request_id": 27,
+          "role": "HIVE_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/201",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node1.rangercompat.apache.org",
+          "id": 201,
+          "request_id": 27,
+          "role": "MAPREDUCE2_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/202",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node1.rangercompat.apache.org",
+          "id": 202,
+          "request_id": 27,
+          "role": "RESOURCEMANAGER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/203",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node1.rangercompat.apache.org",
+          "id": 203,
+          "request_id": 27,
+          "role": "YARN_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/204",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node2.rangercompat.apache.org",
+          "id": 204,
+          "request_id": 27,
+          "role": "APP_TIMELINE_SERVER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/205",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node2.rangercompat.apache.org",
+          "id": 205,
+          "request_id": 27,
+          "role": "HCAT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/206",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node2.rangercompat.apache.org",
+          "id": 206,
+          "request_id": 27,
+          "role": "HISTORYSERVER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/207",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node2.rangercompat.apache.org",
+          "id": 207,
+          "request_id": 27,
+          "role": "HIVE_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/208",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node2.rangercompat.apache.org",
+          "id": 208,
+          "request_id": 27,
+          "role": "MAPREDUCE2_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/209",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node2.rangercompat.apache.org",
+          "id": 209,
+          "request_id": 27,
+          "role": "YARN_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/210",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node3.rangercompat.apache.org",
+          "id": 210,
+          "request_id": 27,
+          "role": "HCAT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/211",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node3.rangercompat.apache.org",
+          "id": 211,
+          "request_id": 27,
+          "role": "HIVE_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/212",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node3.rangercompat.apache.org",
+          "id": 212,
+          "request_id": 27,
+          "role": "HIVE_METASTORE",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/213",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node3.rangercompat.apache.org",
+          "id": 213,
+          "request_id": 27,
+          "role": "MAPREDUCE2_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/214",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node3.rangercompat.apache.org",
+          "id": 214,
+          "request_id": 27,
+          "role": "YARN_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/215",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node1.rangercompat.apache.org",
+          "id": 215,
+          "request_id": 27,
+          "role": "TIMELINE_READER",
+          "stage_id": 1,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/216",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node3.rangercompat.apache.org",
+          "id": 216,
+          "request_id": 27,
+          "role": "HIVE_SERVER",
+          "stage_id": 1,
+          "status": "COMPLETED",
+          "stderr": "SLF4J: Failed to load class \"org.slf4j.impl.StaticLoggerBinder\".\nSLF4J: Defaulting to no-operation (NOP) logger implementation\nSLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/27/tasks/217",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node3.rangercompat.apache.org",
+          "id": 217,
+          "request_id": 27,
+          "role": "WEBHCAT_SERVER",
+          "stage_id": 2,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      }
+    ]
+  }
+}

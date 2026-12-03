@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "principal": "rgr_allow@RANGERCOMPAT.TEST",
+  "kinit_exit_code": 0,
+  "hdfs": {
+    "exit_code": 0,
+    "format": "application/json file content",
+    "content": {
+      "marker": "owned-ranger33-enforcement"
+    }
+  },
+  "beeline": {
+    "exit_code": 0,
+    "format": "csv2",
+    "rows": [
+      [
+        "compat_value"
+      ],
+      [
+        "7"
+      ]
+    ]
+  },
+  "ticket_bytes_recorded": false
+}

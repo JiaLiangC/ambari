@@ -1,0 +1,9 @@
+{
+  "href": "http://127.0.0.1:18081/api/v1/stacks/BIGTOP/versions/3.3.0?fields=Versions/valid,Versions/stack-errors",
+  "Versions": {
+    "stack-errors": [],
+    "stack_name": "BIGTOP",
+    "stack_version": "3.3.0",
+    "valid": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "runtime_integration_commit": "1307a4ddbde95a2f04d3182183d17e53e9469263",
+  "isolated_source_validation": {
+    "AMBARI-26688": {
+      "head": "073ad97ba2ab56f17cc8d0ddd72ba9e5b1f8208f",
+      "focused_tests": 23,
+      "full_rat_reactor": "SUCCESS",
+      "base": "fffc0b8e166e863a492516caa4ade0a7abaf5992"
+    },
+    "AMBARI-26689": {
+      "head": "7b0f03a75155a189355397495b04a78b118a9fbb",
+      "focused_tests": 12,
+      "full_rat_reactor": "SUCCESS",
+      "base": "fffc0b8e166e863a492516caa4ade0a7abaf5992"
+    }
+  }
+}

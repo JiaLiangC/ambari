@@ -1,0 +1,64 @@
+{
+  "request": {
+    "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/14",
+    "Requests": {
+      "aborted_task_count": 0,
+      "cluster_host_info": "{}",
+      "cluster_name": "ranger_compat_cluster",
+      "completed_task_count": 2,
+      "create_time": 1796291588106,
+      "end_time": 1796291591633,
+      "exclusive": false,
+      "failed_task_count": 0,
+      "id": 14,
+      "inputs": null,
+      "operation_level": null,
+      "progress_percent": 100.0,
+      "queued_task_count": 0,
+      "request_context": "Install Ranger after BIGTOP 3.3 optional Solr dependency correction",
+      "request_schedule": null,
+      "request_status": "COMPLETED",
+      "resource_filters": [],
+      "start_time": 1796291588181,
+      "task_count": 2,
+      "timed_out_task_count": 0,
+      "type": "INTERNAL_REQUEST",
+      "user_name": "admin"
+    }
+  },
+  "tasks": {
+    "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/14/tasks?fields=Tasks/id,Tasks/request_id,Tasks/status,Tasks/host_name,Tasks/role,Tasks/command,Tasks/exit_code,Tasks/stderr",
+    "items": [
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/14/tasks/102",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.rangercompat.apache.org",
+          "id": 102,
+          "request_id": 14,
+          "role": "RANGER_ADMIN",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger_compat_cluster/requests/14/tasks/103",
+        "Tasks": {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.rangercompat.apache.org",
+          "id": 103,
+          "request_id": 14,
+          "role": "RANGER_USERSYNC",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      }
+    ]
+  }
+}
