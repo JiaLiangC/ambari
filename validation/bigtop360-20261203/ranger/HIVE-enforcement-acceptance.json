@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "service": "ranger360_cluster_hive",
+  "policy_id": 15,
+  "cases": [
+    {
+      "schema_version": 1,
+      "user": "rgr_allow",
+      "operation_id": "hive-ranger-allowed-select",
+      "sql_sha256": "80938ff5c004783eb3889e89b3db54fdb51690b46bb38f2b676484e11f0e2ee4",
+      "success": true,
+      "has_result": true,
+      "rows": [
+        [
+          "7"
+        ]
+      ]
+    },
+    {
+      "schema_version": 1,
+      "user": "rgr_deny",
+      "operation_id": "hive-ranger-denied-select",
+      "sql_sha256": "80938ff5c004783eb3889e89b3db54fdb51690b46bb38f2b676484e11f0e2ee4",
+      "success": false,
+      "exception_class": "org.apache.hive.service.cli.HiveSQLException",
+      "sql_state": "42000",
+      "error_code": 40000,
+      "diagnostic": "Error while compiling statement: FAILED: HiveAccessControlException Permission denied: user [rgr_deny] does not have [SELECT] privilege on [ranger360_authz/enforcement_data/*]"
+    },
+    {
+      "schema_version": 1,
+      "user": "rgr_allow",
+      "operation_id": "hive-live-policy-revocation-denies",
+      "sql_sha256": "80938ff5c004783eb3889e89b3db54fdb51690b46bb38f2b676484e11f0e2ee4",
+      "success": false,
+      "exception_class": "org.apache.hive.service.cli.HiveSQLException",
+      "sql_state": "42000",
+      "error_code": 40000,
+      "diagnostic": "Error while compiling statement: FAILED: HiveAccessControlException Permission denied: user [rgr_allow] does not have [SELECT] privilege on [ranger360_authz/enforcement_data/*]"
+    },
+    {
+      "schema_version": 1,
+      "user": "rgr_allow",
+      "operation_id": "hive-live-policy-restore-allows",
+      "sql_sha256": "80938ff5c004783eb3889e89b3db54fdb51690b46bb38f2b676484e11f0e2ee4",
+      "success": true,
+      "has_result": true,
+      "rows": [
+        [
+          "7"
+        ]
+      ]
+    }
+  ]
+}

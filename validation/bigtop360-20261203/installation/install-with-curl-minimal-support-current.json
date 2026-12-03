@@ -1,0 +1,559 @@
+{
+  "request": {
+    "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11",
+    "Requests": {
+      "aborted_task_count": 0,
+      "cluster_host_info": "{}",
+      "cluster_name": "ranger360_cluster",
+      "completed_task_count": 35,
+      "create_time": 1796270637005,
+      "end_time": 1796270731181,
+      "exclusive": false,
+      "failed_task_count": 0,
+      "id": 11,
+      "inputs": null,
+      "operation_level": null,
+      "progress_percent": 100.0,
+      "queued_task_count": 0,
+      "request_context": "Install verified BIGTOP 3.6 RPMs with existing curl-minimal preserved",
+      "request_schedule": null,
+      "request_status": "COMPLETED",
+      "resource_filters": [],
+      "start_time": 1796270637021,
+      "task_count": 35,
+      "timed_out_task_count": 0,
+      "type": "INTERNAL_REQUEST",
+      "user_name": "admin"
+    }
+  },
+  "tasks": {
+    "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks?fields=Tasks/id,Tasks/request_id,Tasks/status,Tasks/host_name,Tasks/role,Tasks/command,Tasks/exit_code,Tasks/stderr",
+    "items": [
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/92",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.ranger360.apache.org",
+          "id": 92,
+          "request_id": 11,
+          "role": "DATANODE",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:03:58,436 - The 'hadoop-hdfs-datanode' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:04:11,947 - The 'hadoop-hdfs-datanode' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/93",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.ranger360.apache.org",
+          "id": 93,
+          "request_id": 11,
+          "role": "HDFS_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/94",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.ranger360.apache.org",
+          "id": 94,
+          "request_id": 11,
+          "role": "MAPREDUCE2_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/95",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.ranger360.apache.org",
+          "id": 95,
+          "request_id": 11,
+          "role": "NAMENODE",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:04:19,993 - The 'hadoop-hdfs-namenode' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:04:21,513 - The 'hadoop-hdfs-namenode' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/96",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.ranger360.apache.org",
+          "id": 96,
+          "request_id": 11,
+          "role": "NODEMANAGER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:04:22,515 - The 'hadoop-yarn-nodemanager' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:04:34,250 - The 'hadoop-yarn-nodemanager' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/97",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.ranger360.apache.org",
+          "id": 97,
+          "request_id": 11,
+          "role": "RANGER_ADMIN",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:04:36,322 - The 'ranger-admin' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:05:15,755 - The 'ranger-admin' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/98",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.ranger360.apache.org",
+          "id": 98,
+          "request_id": 11,
+          "role": "RANGER_USERSYNC",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:05:17,128 - The 'ranger-usersync' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:05:18,378 - The 'ranger-usersync' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/99",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.ranger360.apache.org",
+          "id": 99,
+          "request_id": 11,
+          "role": "RESOURCEMANAGER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:05:19,416 - The 'hadoop-yarn-resourcemanager' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:05:20,882 - The 'hadoop-yarn-resourcemanager' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/100",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.ranger360.apache.org",
+          "id": 100,
+          "request_id": 11,
+          "role": "TIMELINE_READER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:05:22,010 - The 'hadoop-yarn-timelinereader' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:05:23,580 - The 'hadoop-yarn-timelinereader' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/101",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.ranger360.apache.org",
+          "id": 101,
+          "request_id": 11,
+          "role": "YARN_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/102",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.ranger360.apache.org",
+          "id": 102,
+          "request_id": 11,
+          "role": "ZOOKEEPER_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:05:27,563 - The 'zookeeper-client' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:05:28,698 - The 'zookeeper-client' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/103",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node1.ranger360.apache.org",
+          "id": 103,
+          "request_id": 11,
+          "role": "ZOOKEEPER_SERVER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:05:29,734 - The 'zookeeper-server' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:05:30,905 - The 'zookeeper-server' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/104",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node2.ranger360.apache.org",
+          "id": 104,
+          "request_id": 11,
+          "role": "APP_TIMELINE_SERVER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:03:58,437 - The 'hadoop-yarn-timelineserver' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:04:19,028 - The 'hadoop-yarn-timelineserver' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/105",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node2.ranger360.apache.org",
+          "id": 105,
+          "request_id": 11,
+          "role": "DATANODE",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:04:20,071 - The 'hadoop-hdfs-datanode' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:04:22,165 - The 'hadoop-hdfs-datanode' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/106",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node2.ranger360.apache.org",
+          "id": 106,
+          "request_id": 11,
+          "role": "HDFS_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/107",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node2.ranger360.apache.org",
+          "id": 107,
+          "request_id": 11,
+          "role": "HISTORYSERVER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:04:29,978 - The 'hadoop-mapreduce-historyserver' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:04:31,007 - The 'hadoop-mapreduce-historyserver' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/108",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node2.ranger360.apache.org",
+          "id": 108,
+          "request_id": 11,
+          "role": "MAPREDUCE2_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/109",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node2.ranger360.apache.org",
+          "id": 109,
+          "request_id": 11,
+          "role": "NODEMANAGER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:04:37,263 - The 'hadoop-yarn-nodemanager' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:04:38,700 - The 'hadoop-yarn-nodemanager' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/110",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node2.ranger360.apache.org",
+          "id": 110,
+          "request_id": 11,
+          "role": "SECONDARY_NAMENODE",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:04:42,056 - The 'hadoop-hdfs-secondarynamenode' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:04:43,451 - The 'hadoop-hdfs-secondarynamenode' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/111",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node2.ranger360.apache.org",
+          "id": 111,
+          "request_id": 11,
+          "role": "YARN_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/112",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node2.ranger360.apache.org",
+          "id": 112,
+          "request_id": 11,
+          "role": "ZOOKEEPER_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:04:47,020 - The 'zookeeper-client' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:04:48,099 - The 'zookeeper-client' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/113",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node2.ranger360.apache.org",
+          "id": 113,
+          "request_id": 11,
+          "role": "ZOOKEEPER_SERVER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:04:49,143 - The 'zookeeper-server' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:04:50,241 - The 'zookeeper-server' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/114",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 114,
+          "request_id": 11,
+          "role": "DATANODE",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:04:07,580 - The 'hadoop-hdfs-datanode' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:04:21,781 - The 'hadoop-hdfs-datanode' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/115",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 115,
+          "request_id": 11,
+          "role": "HCAT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:04:23,172 - The 'hive-webhcat' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:04:42,069 - The 'hive-webhcat' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/116",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 116,
+          "request_id": 11,
+          "role": "HDFS_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/117",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 117,
+          "request_id": 11,
+          "role": "HIVE_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/118",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 118,
+          "request_id": 11,
+          "role": "HIVE_METASTORE",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:04:48,876 - The 'hive-metastore' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:04:50,480 - The 'hive-metastore' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/119",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 119,
+          "request_id": 11,
+          "role": "HIVE_SERVER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:04:51,798 - The 'hive-server2' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:04:53,046 - The 'hive-server2' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/120",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 120,
+          "request_id": 11,
+          "role": "MAPREDUCE2_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/121",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 121,
+          "request_id": 11,
+          "role": "NODEMANAGER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:04:56,184 - The 'hadoop-yarn-nodemanager' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:05:11,500 - The 'hadoop-yarn-nodemanager' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/122",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 122,
+          "request_id": 11,
+          "role": "TEZ_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:05:12,532 - The 'tez-client' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/123",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 123,
+          "request_id": 11,
+          "role": "WEBHCAT_SERVER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/124",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 124,
+          "request_id": 11,
+          "role": "YARN_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/125",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 125,
+          "request_id": 11,
+          "role": "ZOOKEEPER_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:05:23,406 - The 'zookeeper-client' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:05:24,495 - The 'zookeeper-client' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/11/tasks/126",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 126,
+          "request_id": 11,
+          "role": "ZOOKEEPER_SERVER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "2026-12-03 04:05:25,520 - The 'zookeeper-server' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported.\n2026-12-03 04:05:26,571 - The 'zookeeper-server' component did not advertise a version. This may indicate a problem with the component packaging. However, the stack-select tool was able to report a single version installed (3.6.0). This is the version that will be reported."
+        }
+      }
+    ]
+  }
+}

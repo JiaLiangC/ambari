@@ -1,0 +1,23 @@
+{
+  "AMBARI-26685": {
+    "base": "fffc0b8e16",
+    "head": "6ff4e74c3ce3b0b329c9d7178459cb158f6bf8b5",
+    "test_count": 25,
+    "exit_code": 0,
+    "command": "PYTHONPATH=ambari-common/src/main/python:ambari-server/src/test/python python3 -m unittest -q TestBigtop360Stack TestBeforeInstallCurlPackage TestHiveHookProperties"
+  },
+  "AMBARI-26686": {
+    "base": "fffc0b8e16",
+    "head": "58ef4671afec96aec7d88988b02ca79154214f2b",
+    "test_count": 6,
+    "exit_code": 0,
+    "command": "PYTHONPATH=ambari-common/src/main/python:ambari-common/src/test/python python3 -m unittest -q TestSetupRangerPluginXml"
+  },
+  "AMBARI-26687": {
+    "base": "fffc0b8e16",
+    "head": "bb1d9e8ec39906c90f833671db48082548541969",
+    "test_count": 215,
+    "exit_code": 0,
+    "command": "PYTHONPATH=ambari-common/src/main/python:ambari-server/src/main/resources/stacks:ambari-server/src/test/python python3 -m unittest -q TestKerberosBigtop TestHdfsBigtop TestHdfsSecureGcLog TestYarnKerberosQuorum TestYarnBigtopWorkflows"
+  }
+}

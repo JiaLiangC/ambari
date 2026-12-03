@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "completed_at": "2026-12-03T06:14:20.316338+00:00",
+  "cluster": {
+    "cluster_id": 52,
+    "cluster_name": "ranger360_cluster",
+    "provisioning_state": "INSTALLED",
+    "security_type": "KERBEROS"
+  },
+  "stack_version": "3.6.0",
+  "realm": "RANGER360.TEST",
+  "services": {
+    "HDFS": "STARTED",
+    "HIVE": "STARTED",
+    "KERBEROS": "INSTALLED",
+    "MAPREDUCE2": "STARTED",
+    "RANGER": "STARTED",
+    "TEZ": "INSTALLED",
+    "YARN": "STARTED",
+    "ZOOKEEPER": "STARTED"
+  },
+  "hosts": [
+    {
+      "cluster_name": "ranger360_cluster",
+      "host_name": "node1.ranger360.apache.org",
+      "host_status": "HEALTHY",
+      "os_type": "redhat9"
+    },
+    {
+      "cluster_name": "ranger360_cluster",
+      "host_name": "node2.ranger360.apache.org",
+      "host_status": "HEALTHY",
+      "os_type": "redhat9"
+    },
+    {
+      "cluster_name": "ranger360_cluster",
+      "host_name": "node3.ranger360.apache.org",
+      "host_status": "HEALTHY",
+      "os_type": "redhat9"
+    }
+  ],
+  "component_state_counts": {
+    "STARTED": 20,
+    "INSTALLED": 18
+  },
+  "stale_component_count": 0,
+  "active_request_count": 0,
+  "kerberos_access_cases": 12,
+  "native_ranger_audit_matches": 10,
+  "post_refresh": {
+    "hdfs": {
+      "allow": {
+        "schema_version": 1,
+        "operation_id": "final-kerberos-hdfs-allow",
+        "kind": "hdfs",
+        "requested_username": "rgr_allow",
+        "configured_authentication": "kerberos",
+        "authenticated_principal": "rgr_allow@RANGER360.TEST",
+        "short_username": "rgr_allow",
+        "authentication_method": "KERBEROS",
+        "ticket_metadata": [
+          {
+            "client": "rgr_allow@RANGER360.TEST",
+            "server": "krbtgt/RANGER360.TEST@RANGER360.TEST",
+            "expires_at_ms": 1796364855000,
+            "current": true
+          }
+        ],
+        "content": "{\"marker\": \"owned-ranger360-enforcement\"}",
+        "success": true
+      },
+      "deny": {
+        "schema_version": 1,
+        "operation_id": "final-kerberos-hdfs-deny",
+        "kind": "hdfs",
+        "requested_username": "rgr_deny",
+        "configured_authentication": "kerberos",
+        "authenticated_principal": "rgr_deny@RANGER360.TEST",
+        "short_username": "rgr_deny",
+        "authentication_method": "KERBEROS",
+        "ticket_metadata": [
+          {
+            "client": "rgr_deny@RANGER360.TEST",
+            "server": "krbtgt/RANGER360.TEST@RANGER360.TEST",
+            "expires_at_ms": 1796364856000,
+            "current": true
+          }
+        ],
+        "success": false,
+        "exception_class": "org.apache.hadoop.security.AccessControlException",
+        "diagnostic": "org.apache.ranger.authorization.hadoop.exceptions.RangerAccessControlException: Permission denied: user=rgr_deny, access=READ, inode=\"/ranger-enforcement/access.json\"\n\tat org.apache.hadoop.hdfs.server.namenode.FSPermissionChecker.checkPermission(FSPermissionChecker.java:408)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirectory.checkPermission(FSDirectory.java:1964)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirectory.checkPermission(FSDirectory.java:1945)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirectory.checkPathAccess(FSDirectory.java:1895)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirStatAndListingOp.getBlockLocations(FSDirStatAndListingOp.java:162)\n\tat org.apache.hadoop.hdfs.server.namenode.FSNamesystem.getBlockLocations(FSNamesystem.java:2198)\n\tat org.apache.hadoop.hdfs.server.namenode.NameNodeRpcServer.getBlockLocations(NameNodeRpcServer.java:795)\n\tat org.apache.hadoop.hdfs.protocolPB.ClientNamenodeProtocolServerSideTranslatorPB.getBlockLocations(ClientNamenodeProtocolServerSideTranslatorPB.java:468)\n\tat org.apache.hadoop.hdfs.protocol.proto.ClientNamenodeProtocolProtos$ClientNamenodeProtocol$2.callBlockingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:621)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:589)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:573)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1246)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1169)\n\tat java.base/java.security.AccessController.doPrivileged(AccessController.java:712)\n\tat java.base/javax.security.auth.Subject.doAs(Subject.java:439)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:247)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1951)\n\tat org.apache.hadoop.ipc.Server$Handler.run(Server.java:3198)\nCaused by: org.apache.ranger.authorization.hadoop.exceptions.RangerAccessControlException: Permission denied: user=rgr_deny, access=READ, inode=\"/ranger-enforcement/access.json\"\n\tat org.apache.ranger.authorization.hadoop.RangerHdfsAuthorizer$RangerAccessControlEnforcer.checkRangerPermission(RangerHdfsAuthorizer.java:656)\n\tat org.apache.ranger.authorization.hadoop.RangerHdfsAuthorizer$RangerAccessControlEnforcer.checkPermissionWithContext(RangerHdfsAuthorizer.java:262)\n\tat org.apache.hadoop.hdfs.server.namenode.FSPermissionChecker$1.lambda$checkPermissionWithContext$2(FSPermissionChecker.java:229)\n\tat org.apache.hadoop.hdfs.server.namenode.FSPermissionChecker.runCheckPermission(FSPermissionChecker.java:189)\n\tat org.apache.hadoop.hdfs.server.namenode.FSPermissionChecker$1.checkPermissionWithContext(FSPermissionChecker.java:228)\n\tat org.apache.hadoop.hdfs.server.namenode.FSPermissionChecker.checkPermission(FSPermissionChecker.java:395)\n\t... 19 more\n",
+        "remote_exception_class": "org.apache.hadoop.security.AccessControlException",
+        "cause_classes": [
+          "org.apache.hadoop.security.AccessControlException",
+          "org.apache.hadoop.ipc.RemoteException"
+        ]
+      }
+    },
+    "hive": {
+      "allow": {
+        "schema_version": 1,
+        "operation_id": "final-kerberos-hive-allow",
+        "kind": "hive",
+        "requested_username": "rgr_allow",
+        "configured_authentication": "kerberos",
+        "authenticated_principal": "rgr_allow@RANGER360.TEST",
+        "short_username": "rgr_allow",
+        "authentication_method": "KERBEROS",
+        "ticket_metadata": [
+          {
+            "client": "rgr_allow@RANGER360.TEST",
+            "server": "krbtgt/RANGER360.TEST@RANGER360.TEST",
+            "expires_at_ms": 1796364857000,
+            "current": true
+          }
+        ],
+        "rows": [
+          [
+            "7"
+          ]
+        ],
+        "success": true
+      },
+      "deny": {
+        "schema_version": 1,
+        "operation_id": "final-kerberos-hive-deny",
+        "kind": "hive",
+        "requested_username": "rgr_deny",
+        "configured_authentication": "kerberos",
+        "authenticated_principal": "rgr_deny@RANGER360.TEST",
+        "short_username": "rgr_deny",
+        "authentication_method": "KERBEROS",
+        "ticket_metadata": [
+          {
+            "client": "rgr_deny@RANGER360.TEST",
+            "server": "krbtgt/RANGER360.TEST@RANGER360.TEST",
+            "expires_at_ms": 1796364859000,
+            "current": true
+          }
+        ],
+        "success": false,
+        "exception_class": "java.lang.reflect.UndeclaredThrowableException",
+        "sql_state": "42000",
+        "error_code": 40000,
+        "cause_classes": [
+          "java.lang.reflect.UndeclaredThrowableException",
+          "org.apache.hive.service.cli.HiveSQLException"
+        ]
+      }
+    }
+  },
+  "nodemanager_supervised_recovery_restored": true,
+  "focused_source_tests_passed": 215,
+  "ambari_server_compilation": false,
+  "bigdata_component_compilation": false,
+  "native_hdfs_and_beeline_passed": true,
+  "secure_datanode_restart": {
+    "request_id": 35,
+    "status": "COMPLETED",
+    "tasks": {
+      "COMPLETED": 1
+    }
+  },
+  "final_state_checked_at": "2026-12-03T06:25:59.922244+00:00"
+}

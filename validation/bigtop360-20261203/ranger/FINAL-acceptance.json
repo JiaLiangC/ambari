@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-03T04:35:13.647491+00:00",
+  "passed": true,
+  "cluster": {
+    "cluster_id": 52,
+    "cluster_name": "ranger360_cluster",
+    "provisioning_state": "INSTALLED"
+  },
+  "stack": {
+    "name": "BIGTOP",
+    "version": "3.6.0"
+  },
+  "services": {
+    "HDFS": "STARTED",
+    "HIVE": "STARTED",
+    "MAPREDUCE2": "STARTED",
+    "RANGER": "STARTED",
+    "TEZ": "INSTALLED",
+    "YARN": "STARTED",
+    "ZOOKEEPER": "STARTED"
+  },
+  "hosts": [
+    {
+      "cluster_name": "ranger360_cluster",
+      "host_name": "node1.ranger360.apache.org",
+      "host_status": "HEALTHY",
+      "os_type": "redhat9"
+    },
+    {
+      "cluster_name": "ranger360_cluster",
+      "host_name": "node2.ranger360.apache.org",
+      "host_status": "HEALTHY",
+      "os_type": "redhat9"
+    },
+    {
+      "cluster_name": "ranger360_cluster",
+      "host_name": "node3.ranger360.apache.org",
+      "host_status": "HEALTHY",
+      "os_type": "redhat9"
+    }
+  ],
+  "component_state_counts": {
+    "STARTED": 20,
+    "INSTALLED": 15
+  },
+  "stale_component_count": 0,
+  "active_request_count": 0,
+  "old_cluster_containers": [
+    {
+      "name": "/ambari-community-cluster-785ab6ba-controller-1",
+      "running": false
+    },
+    {
+      "name": "/bigtop360-repository",
+      "running": false
+    },
+    {
+      "name": "/ambari-bigtop360-additions-20261202-worker4-1",
+      "running": false
+    },
+    {
+      "name": "/ambari-bigtop360-additions-20261202-worker5-1",
+      "running": false
+    },
+    {
+      "name": "/ambari-bigtop360-additions-20261202-worker6-1",
+      "running": false
+    }
+  ],
+  "refresh": {
+    "request_id": 19,
+    "status": "COMPLETED",
+    "tasks": {
+      "COMPLETED": 25
+    }
+  },
+  "hdfs_cases_passed": 4,
+  "hive_cases_passed": 4,
+  "native_audit_cases_matched": 8,
+  "post_refresh": {
+    "hdfs_allow": {
+      "operation": "final-hdfs-allow-after-config-refresh",
+      "http_status": 200,
+      "marker_matched": true
+    },
+    "hdfs_deny": {
+      "operation": "final-hdfs-deny-after-config-refresh",
+      "http_status": 403,
+      "exception": "AccessControlException"
+    },
+    "hive_allow": {
+      "schema_version": 1,
+      "user": "rgr_allow",
+      "operation_id": "final-hive-allow-after-config-refresh",
+      "sql_sha256": "80938ff5c004783eb3889e89b3db54fdb51690b46bb38f2b676484e11f0e2ee4",
+      "success": true,
+      "has_result": true,
+      "rows": [
+        [
+          "7"
+        ]
+      ]
+    },
+    "hive_deny": {
+      "schema_version": 1,
+      "user": "rgr_deny",
+      "operation_id": "final-hive-deny-after-config-refresh",
+      "sql_sha256": "80938ff5c004783eb3889e89b3db54fdb51690b46bb38f2b676484e11f0e2ee4",
+      "success": false,
+      "exception_class": "org.apache.hive.service.cli.HiveSQLException",
+      "sql_state": "42000",
+      "error_code": 40000,
+      "diagnostic": "Error while compiling statement: FAILED: HiveAccessControlException Permission denied: user [rgr_deny] does not have [SELECT] privilege on [ranger360_authz/enforcement_data/*]"
+    }
+  },
+  "ambari_server_compilation": false,
+  "bigdata_component_compilation": false,
+  "identity_mode": "Non-Kerberos test cluster: HDFS simple authentication and Hive NONE authentication; authorization verified with separate test identities"
+}

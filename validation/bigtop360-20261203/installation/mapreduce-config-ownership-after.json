@@ -1,0 +1,24 @@
+{
+  "href": "http://127.0.0.1:18081/api/v1/stacks/BIGTOP/versions/3.6.0/services/MAPREDUCE2?fields=StackServices/config_types",
+  "StackServices": {
+    "service_name": "MAPREDUCE2",
+    "stack_name": "BIGTOP",
+    "stack_version": "3.6.0",
+    "config_types": {
+      "mapred-env": {
+        "supports": {
+          "adding_forbidden": "true",
+          "do_not_extend": "false",
+          "final": "false"
+        }
+      },
+      "mapred-site": {
+        "supports": {
+          "adding_forbidden": "false",
+          "do_not_extend": "false",
+          "final": "true"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "cluster_name": "ranger360_cluster",
+  "id": 344,
+  "request_id": 24,
+  "role": "DATANODE",
+  "stage_id": 1,
+  "status": "FAILED",
+  "stderr": "NoneType: None\n\nThe above exception was the cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.2.0/services/HDFS/package/scripts/datanode.py\", line 212, in <module>\n    DataNode().execute()\n  File \"/usr/lib/ambari-agent/lib/resource_management/libraries/script/script.py\", line 388, in execute\n    method(env)\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.2.0/services/HDFS/package/scripts/datanode.py\", line 86, in start\n    datanode(action=\"start\")\n  File \"/usr/lib/ambari-agent/lib/ambari_commons/os_family_impl.py\", line 91, in thunk\n    return fn(*args, **kwargs)\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.2.0/services/HDFS/package/scripts/hdfs_datanode.py\", line 81, in datanode\n    service(\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.2.0/services/HDFS/package/scripts/utils.py\", line 412, in service\n    hdfs_process.wait_for_running_process(\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.2.0/services/HDFS/package/scripts/hdfs_process.py\", line 118, in wait_for_running_process\n    identity = safe_process.read_running_process(\n  File \"/usr/lib/ambari-agent/lib/resource_management/libraries/functions/safe_process.py\", line 231, in read_running_process\n    identity = inspect_process(pid, expected_user, expected_cmdline)\n  File \"/usr/lib/ambari-agent/lib/resource_management/libraries/functions/safe_process.py\", line 192, in inspect_process\n    raise Fail(\nresource_management.core.exceptions.Fail: Refusing process 125501: owner does not match service user root"
+}

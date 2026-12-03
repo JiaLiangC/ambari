@@ -1,0 +1,14 @@
+{
+  "phase": "responded",
+  "operation": "install-fresh-cluster",
+  "method": "POST",
+  "path": "/clusters/ranger360_cluster",
+  "submitted_at": "2026-12-03T03:51:30.386131+00:00",
+  "response": {
+    "http_status": 500,
+    "body": {
+      "status": 500,
+      "message": "An exception occurred during cluster provisioning: Failed to set configurations on cluster: org.apache.ambari.server.AmbariException: Configuration with tag 'INITIAL' exists for 'yarn-env'"
+    }
+  }
+}

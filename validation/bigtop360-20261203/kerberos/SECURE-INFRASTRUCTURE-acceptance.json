@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "hdfs_live_nodes": 3,
+  "yarn_running_nodes": 3,
+  "hdfs_nodes": [
+    "node3.ranger360.apache.org:1019",
+    "node1.ranger360.apache.org:1019",
+    "node2.ranger360.apache.org:1019"
+  ],
+  "yarn_nodes": [
+    {
+      "state": "RUNNING",
+      "id": "node2.ranger360.apache.org:45454",
+      "nodeHostName": "node2.ranger360.apache.org"
+    },
+    {
+      "state": "RUNNING",
+      "id": "node1.ranger360.apache.org:45454",
+      "nodeHostName": "node1.ranger360.apache.org"
+    },
+    {
+      "state": "RUNNING",
+      "id": "node3.ranger360.apache.org:45454",
+      "nodeHostName": "node3.ranger360.apache.org"
+    }
+  ]
+}

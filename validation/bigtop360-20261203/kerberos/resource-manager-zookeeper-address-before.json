@@ -1,0 +1,5 @@
+{
+  "hadoop.zk.address": "localhost:2181",
+  "managed_quorum": "node1.ranger360.apache.org:2181,node2.ranger360.apache.org:2181,node3.ranger360.apache.org:2181",
+  "observed_kdc_failure": "zookeeper/localhost@RANGER360.TEST not found"
+}

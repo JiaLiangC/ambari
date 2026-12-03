@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "services": {
+    "hdfs": {
+      "service": "ranger360_cluster_hadoop",
+      "policy_id": 14,
+      "resource": "/ranger-enforcement/access.json",
+      "cases": [
+        {
+          "user": "rgr_allow",
+          "result": 1,
+          "policy_version": 1,
+          "event": {
+            "id": "05adea3a-b356-42c1-9a58-3c3e45b1e057-0",
+            "repo": "ranger360_cluster_hadoop",
+            "reqUser": "rgr_allow",
+            "resource": "/ranger-enforcement/access.json",
+            "access": "open",
+            "action": "read",
+            "result": 1,
+            "policy": 14,
+            "policy_version": 1,
+            "enforcer": "ranger-acl",
+            "evtTime": "2026-12-03 04:25:03.653",
+            "reqData": null
+          }
+        },
+        {
+          "user": "rgr_deny",
+          "result": 0,
+          "policy_version": 1,
+          "event": {
+            "id": "9eebc89d-aac6-43c5-b5a5-b941f6e63bb9-0",
+            "repo": "ranger360_cluster_hadoop",
+            "reqUser": "rgr_deny",
+            "resource": "/ranger-enforcement/access.json",
+            "access": "open",
+            "action": "read",
+            "result": 0,
+            "policy": 14,
+            "policy_version": 1,
+            "enforcer": "ranger-acl",
+            "evtTime": "2026-12-03 04:25:03.826",
+            "reqData": null
+          }
+        },
+        {
+          "user": "rgr_allow",
+          "result": 0,
+          "policy_version": 2,
+          "event": {
+            "id": "6988b3c8-5ef8-4575-b812-c4ac2ce257ab-0",
+            "repo": "ranger360_cluster_hadoop",
+            "reqUser": "rgr_allow",
+            "resource": "/ranger-enforcement/access.json",
+            "access": "open",
+            "action": "read",
+            "result": 0,
+            "policy": 14,
+            "policy_version": 2,
+            "enforcer": "ranger-acl",
+            "evtTime": "2026-12-03 04:25:05.511",
+            "reqData": null
+          }
+        },
+        {
+          "user": "rgr_allow",
+          "result": 1,
+          "policy_version": 3,
+          "event": {
+            "id": "6d9c432c-b0d6-41b3-b569-0c2d5f31326c-0",
+            "repo": "ranger360_cluster_hadoop",
+            "reqUser": "rgr_allow",
+            "resource": "/ranger-enforcement/access.json",
+            "access": "open",
+            "action": "read",
+            "result": 1,
+            "policy": 14,
+            "policy_version": 3,
+            "enforcer": "ranger-acl",
+            "evtTime": "2026-12-03 04:25:07.187",
+            "reqData": null
+          }
+        }
+      ]
+    },
+    "hive": {
+      "service": "ranger360_cluster_hive",
+      "policy_id": 15,
+      "resource": "ranger360_authz/enforcement_data/id",
+      "cases": [
+        {
+          "user": "rgr_allow",
+          "result": 1,
+          "policy_version": 1,
+          "event": {
+            "id": "568d3519-3d3f-4e27-84d5-dfe2d7636bc4-0",
+            "repo": "ranger360_cluster_hive",
+            "reqUser": "rgr_allow",
+            "resource": "ranger360_authz/enforcement_data/id",
+            "access": "SELECT",
+            "action": "select",
+            "result": 1,
+            "policy": 15,
+            "policy_version": 1,
+            "enforcer": "ranger-acl",
+            "evtTime": "2026-12-03 04:29:46.900",
+            "reqData": "SELECT id FROM ranger360_authz.enforcement_data LIMIT 10"
+          }
+        },
+        {
+          "user": "rgr_deny",
+          "result": 0,
+          "policy_version": 1,
+          "event": {
+            "id": "950a1378-7450-433d-960d-fcc70170bc4b-0",
+            "repo": "ranger360_cluster_hive",
+            "reqUser": "rgr_deny",
+            "resource": "ranger360_authz/enforcement_data/id",
+            "access": "SELECT",
+            "action": "select",
+            "result": 0,
+            "policy": 15,
+            "policy_version": 1,
+            "enforcer": "ranger-acl",
+            "evtTime": "2026-12-03 04:29:47.681",
+            "reqData": "SELECT id FROM ranger360_authz.enforcement_data LIMIT 10"
+          }
+        },
+        {
+          "user": "rgr_allow",
+          "result": 0,
+          "policy_version": 2,
+          "event": {
+            "id": "41539b4f-fb93-4ad8-9f41-2b0ee57170b5-0",
+            "repo": "ranger360_cluster_hive",
+            "reqUser": "rgr_allow",
+            "resource": "ranger360_authz/enforcement_data/id",
+            "access": "SELECT",
+            "action": "select",
+            "result": 0,
+            "policy": 15,
+            "policy_version": 2,
+            "enforcer": "ranger-acl",
+            "evtTime": "2026-12-03 04:29:49.945",
+            "reqData": "SELECT id FROM ranger360_authz.enforcement_data LIMIT 10"
+          }
+        },
+        {
+          "user": "rgr_allow",
+          "result": 1,
+          "policy_version": 3,
+          "event": {
+            "id": "e77977ef-2f57-4f76-af44-274ce902807a-0",
+            "repo": "ranger360_cluster_hive",
+            "reqUser": "rgr_allow",
+            "resource": "ranger360_authz/enforcement_data/id",
+            "access": "SELECT",
+            "action": "select",
+            "result": 1,
+            "policy": 15,
+            "policy_version": 3,
+            "enforcer": "ranger-acl",
+            "evtTime": "2026-12-03 04:29:52.165",
+            "reqData": "SELECT id FROM ranger360_authz.enforcement_data LIMIT 10"
+          }
+        }
+      ]
+    }
+  }
+}

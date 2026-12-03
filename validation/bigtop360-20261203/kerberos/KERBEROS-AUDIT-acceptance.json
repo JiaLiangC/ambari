@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "kerberos_activation_epoch": 1796275402.225125,
+  "native_audit_timezone": "UTC",
+  "services": {
+    "hdfs": {
+      "policy_id": 14,
+      "policy_versions": {
+        "initial": 3,
+        "revoked": 4,
+        "restored": 5
+      },
+      "cases": [
+        {
+          "case": "valid-allowed-user",
+          "event": {
+            "id": "ec22ae60-40dc-4ae0-bbf3-0363091fb390-0",
+            "repo": "ranger360_cluster_hadoop",
+            "reqUser": "rgr_allow",
+            "evtTime": "2026-12-03 05:54:37.965",
+            "resource": "/ranger-enforcement/access.json",
+            "result": 1,
+            "policy": 14,
+            "policy_version": 3,
+            "enforcer": "ranger-acl",
+            "reqData": null
+          }
+        },
+        {
+          "case": "valid-denied-user",
+          "event": {
+            "id": "ce5cf142-3c9b-4c8e-812b-acc332287cf8-0",
+            "repo": "ranger360_cluster_hadoop",
+            "reqUser": "rgr_deny",
+            "evtTime": "2026-12-03 05:54:40.650",
+            "resource": "/ranger-enforcement/access.json",
+            "result": 0,
+            "policy": 14,
+            "policy_version": 3,
+            "enforcer": "ranger-acl",
+            "reqData": null
+          }
+        },
+        {
+          "case": "cannot-spoof-allowed-username",
+          "event": {
+            "id": "28c4dca6-20cb-41db-9c6b-88e1f41a5662-0",
+            "repo": "ranger360_cluster_hadoop",
+            "reqUser": "rgr_deny",
+            "evtTime": "2026-12-03 05:54:38.967",
+            "resource": "/ranger-enforcement/access.json",
+            "result": 0,
+            "policy": 14,
+            "policy_version": 3,
+            "enforcer": "ranger-acl",
+            "reqData": null
+          }
+        },
+        {
+          "case": "live-revocation-denies",
+          "event": {
+            "id": "3ab784b8-c608-4898-900c-8e4cd3e19bd7-0",
+            "repo": "ranger360_cluster_hadoop",
+            "reqUser": "rgr_allow",
+            "evtTime": "2026-12-03 05:54:42.068",
+            "resource": "/ranger-enforcement/access.json",
+            "result": 0,
+            "policy": 14,
+            "policy_version": 4,
+            "enforcer": "ranger-acl",
+            "reqData": null
+          }
+        },
+        {
+          "case": "live-restoration-allows",
+          "event": {
+            "id": "d95f76b8-5575-4f2c-b0a7-c924bd12ebe1-0",
+            "repo": "ranger360_cluster_hadoop",
+            "reqUser": "rgr_allow",
+            "evtTime": "2026-12-03 05:54:44.671",
+            "resource": "/ranger-enforcement/access.json",
+            "result": 1,
+            "policy": 14,
+            "policy_version": 5,
+            "enforcer": "ranger-acl",
+            "reqData": null
+          }
+        }
+      ],
+      "unauthenticated_case": "Rejected before Ranger authorization; see client ticket/GSS metadata and protocol endpoint rejection"
+    },
+    "hive": {
+      "policy_id": 15,
+      "policy_versions": {
+        "initial": 3,
+        "revoked": 4,
+        "restored": 5
+      },
+      "cases": [
+        {
+          "case": "valid-allowed-user",
+          "event": {
+            "id": "24b8ae62-0e20-49ab-8d4b-4b76e643e91b-0",
+            "repo": "ranger360_cluster_hive",
+            "reqUser": "rgr_allow",
+            "evtTime": "2026-12-03 05:58:06.047",
+            "resource": "ranger360_authz/enforcement_data/id",
+            "result": 1,
+            "policy": 15,
+            "policy_version": 3,
+            "enforcer": "ranger-acl",
+            "reqData": "SELECT id FROM ranger360_authz.enforcement_data LIMIT 10"
+          }
+        },
+        {
+          "case": "valid-denied-user",
+          "event": {
+            "id": "df610722-261e-47fa-8e51-4720c30b0f32-0",
+            "repo": "ranger360_cluster_hive",
+            "reqUser": "rgr_deny",
+            "evtTime": "2026-12-03 05:58:08.553",
+            "resource": "ranger360_authz/enforcement_data/id",
+            "result": 0,
+            "policy": 15,
+            "policy_version": 3,
+            "enforcer": "ranger-acl",
+            "reqData": "SELECT id FROM ranger360_authz.enforcement_data LIMIT 10"
+          }
+        },
+        {
+          "case": "cannot-spoof-allowed-username",
+          "event": {
+            "id": "a689216a-2d75-49f4-b841-a9713da6567e-0",
+            "repo": "ranger360_cluster_hive",
+            "reqUser": "rgr_deny",
+            "evtTime": "2026-12-03 05:58:06.986",
+            "resource": "ranger360_authz/enforcement_data/id",
+            "result": 0,
+            "policy": 15,
+            "policy_version": 3,
+            "enforcer": "ranger-acl",
+            "reqData": "SELECT id FROM ranger360_authz.enforcement_data LIMIT 10"
+          }
+        },
+        {
+          "case": "live-revocation-denies",
+          "event": {
+            "id": "6485c864-04a8-4f06-9dad-483d8739f4e2-0",
+            "repo": "ranger360_cluster_hive",
+            "reqUser": "rgr_allow",
+            "evtTime": "2026-12-03 05:58:10.976",
+            "resource": "ranger360_authz/enforcement_data/id",
+            "result": 0,
+            "policy": 15,
+            "policy_version": 4,
+            "enforcer": "ranger-acl",
+            "reqData": "SELECT id FROM ranger360_authz.enforcement_data LIMIT 10"
+          }
+        },
+        {
+          "case": "live-restoration-allows",
+          "event": {
+            "id": "307f0efb-91dc-408b-a8e3-1b1dc1f44cd6-0",
+            "repo": "ranger360_cluster_hive",
+            "reqUser": "rgr_allow",
+            "evtTime": "2026-12-03 05:58:12.304",
+            "resource": "ranger360_authz/enforcement_data/id",
+            "result": 1,
+            "policy": 15,
+            "policy_version": 5,
+            "enforcer": "ranger-acl",
+            "reqData": "SELECT id FROM ranger360_authz.enforcement_data LIMIT 10"
+          }
+        }
+      ],
+      "unauthenticated_case": "Rejected before Ranger authorization; see client ticket/GSS metadata and protocol endpoint rejection"
+    }
+  }
+}

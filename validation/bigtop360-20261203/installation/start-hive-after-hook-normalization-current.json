@@ -1,0 +1,109 @@
+{
+  "request": {
+    "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/16",
+    "Requests": {
+      "aborted_task_count": 0,
+      "cluster_host_info": "{}",
+      "cluster_name": "ranger360_cluster",
+      "completed_task_count": 5,
+      "create_time": 1796271410548,
+      "end_time": 1796271480402,
+      "exclusive": false,
+      "failed_task_count": 0,
+      "id": 16,
+      "inputs": null,
+      "operation_level": null,
+      "progress_percent": 100.0,
+      "queued_task_count": 0,
+      "request_context": "Normalize empty hook lists before Hive SYS schema initialization",
+      "request_schedule": null,
+      "request_status": "COMPLETED",
+      "resource_filters": [],
+      "start_time": 1796271410554,
+      "task_count": 5,
+      "timed_out_task_count": 0,
+      "type": "INTERNAL_REQUEST",
+      "user_name": "admin"
+    }
+  },
+  "tasks": {
+    "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/16/tasks?fields=Tasks/id,Tasks/request_id,Tasks/status,Tasks/host_name,Tasks/role,Tasks/command,Tasks/exit_code,Tasks/stderr",
+    "items": [
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/16/tasks/225",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 225,
+          "request_id": 16,
+          "role": "HCAT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/16/tasks/226",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "INSTALL",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 226,
+          "request_id": 16,
+          "role": "HIVE_CLIENT",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/16/tasks/227",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "START",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 227,
+          "request_id": 16,
+          "role": "HIVE_METASTORE",
+          "stage_id": 1,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/16/tasks/228",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "START",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 228,
+          "request_id": 16,
+          "role": "HIVE_SERVER",
+          "stage_id": 2,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      },
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/16/tasks/229",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "START",
+          "exit_code": 0,
+          "host_name": "node3.ranger360.apache.org",
+          "id": 229,
+          "request_id": 16,
+          "role": "WEBHCAT_SERVER",
+          "stage_id": 3,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      }
+    ]
+  }
+}

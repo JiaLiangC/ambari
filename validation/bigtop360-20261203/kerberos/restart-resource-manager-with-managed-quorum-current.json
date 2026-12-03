@@ -1,0 +1,57 @@
+{
+  "request": {
+    "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/33",
+    "Requests": {
+      "aborted_task_count": 0,
+      "cluster_host_info": "{}",
+      "cluster_name": "ranger360_cluster",
+      "completed_task_count": 1,
+      "create_time": 1796277969419,
+      "end_time": 1796277974836,
+      "exclusive": false,
+      "failed_task_count": 0,
+      "id": 33,
+      "inputs": "{\"HAS_RESOURCE_FILTERS\":\"true\"}",
+      "operation_level": null,
+      "progress_percent": 100.0,
+      "queued_task_count": 0,
+      "request_context": "Use managed ZooKeeper FQDNs instead of localhost for Kerberos RM state-store authentication",
+      "request_schedule": null,
+      "request_status": "COMPLETED",
+      "resource_filters": [
+        {
+          "service_name": "YARN",
+          "component_name": "RESOURCEMANAGER",
+          "hosts": [
+            "node1.ranger360.apache.org"
+          ]
+        }
+      ],
+      "start_time": 1796277969424,
+      "task_count": 1,
+      "timed_out_task_count": 0,
+      "type": "COMMAND",
+      "user_name": "admin"
+    }
+  },
+  "tasks": {
+    "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/33/tasks?fields=Tasks/id,Tasks/request_id,Tasks/status,Tasks/host_name,Tasks/role,Tasks/command,Tasks/exit_code,Tasks/stderr",
+    "items": [
+      {
+        "href": "http://127.0.0.1:18081/api/v1/clusters/ranger360_cluster/requests/33/tasks/442",
+        "Tasks": {
+          "cluster_name": "ranger360_cluster",
+          "command": "CUSTOM_COMMAND",
+          "exit_code": 0,
+          "host_name": "node1.ranger360.apache.org",
+          "id": 442,
+          "request_id": 33,
+          "role": "RESOURCEMANAGER",
+          "stage_id": 0,
+          "status": "COMPLETED",
+          "stderr": "None"
+        }
+      }
+    ]
+  }
+}

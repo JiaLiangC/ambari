@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "principal": "rgr_allow@RANGER360.TEST",
+  "ticket_cache_valid": true,
+  "hdfs_marker_matched": true,
+  "beeline_rows": [
+    {
+      "access_value": 7
+    }
+  ],
+  "client_configuration": {
+    "hive_url": "jdbc:hive2://node3.ranger360.apache.org:10000/default;principal=hive/node3.ranger360.apache.org@RANGER360.TEST",
+    "keytab_path_only": "/var/lib/ranger-kerberos-tests/rgr_allow/user.keytab"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "service": "ranger360_cluster_hadoop",
+  "policy_id": 14,
+  "cases": [
+    {
+      "operation": "hdfs-ranger-allows-despite-posix-zero",
+      "http_status": 200,
+      "marker_matched": true
+    },
+    {
+      "operation": "hdfs-ranger-denies-despite-posix-world-read",
+      "http_status": 403,
+      "exception": "AccessControlException"
+    },
+    {
+      "operation": "hdfs-live-policy-revocation-denies",
+      "http_status": 403,
+      "exception": "AccessControlException"
+    },
+    {
+      "operation": "hdfs-live-policy-restore-allows",
+      "http_status": 200,
+      "marker_matched": true
+    }
+  ]
+}
