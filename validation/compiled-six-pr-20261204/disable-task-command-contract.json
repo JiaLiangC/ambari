@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "cluster_id": 2,
+  "request_id": 43,
+  "rows": [
+    {
+      "task_id": 414,
+      "request_id": 43,
+      "role": "KERBEROS_CLIENT",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "REMOVE_KEYTAB",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 412,
+      "request_id": 43,
+      "role": "KERBEROS_CLIENT",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "REMOVE_KEYTAB",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 413,
+      "request_id": 43,
+      "role": "KERBEROS_CLIENT",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "REMOVE_KEYTAB",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 406,
+      "request_id": 43,
+      "role": "ZOOKEEPER_SERVER",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 405,
+      "request_id": 43,
+      "role": "ZOOKEEPER_CLIENT",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 404,
+      "request_id": 43,
+      "role": "YARN_CLIENT",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 403,
+      "request_id": 43,
+      "role": "WEBHCAT_SERVER",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 402,
+      "request_id": 43,
+      "role": "TEZ_CLIENT",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 401,
+      "request_id": 43,
+      "role": "NODEMANAGER",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 400,
+      "request_id": 43,
+      "role": "MAPREDUCE2_CLIENT",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 399,
+      "request_id": 43,
+      "role": "KERBEROS_CLIENT",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 398,
+      "request_id": 43,
+      "role": "HIVE_SERVER",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 389,
+      "request_id": 43,
+      "role": "TIMELINE_READER",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 397,
+      "request_id": 43,
+      "role": "HIVE_METASTORE",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 388,
+      "request_id": 43,
+      "role": "RESOURCEMANAGER",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 396,
+      "request_id": 43,
+      "role": "HIVE_CLIENT",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 395,
+      "request_id": 43,
+      "role": "HDFS_CLIENT",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 394,
+      "request_id": 43,
+      "role": "HCAT",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 392,
+      "request_id": 43,
+      "role": "SECONDARY_NAMENODE",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 387,
+      "request_id": 43,
+      "role": "RANGER_USERSYNC",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 386,
+      "request_id": 43,
+      "role": "RANGER_ADMIN",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 391,
+      "request_id": 43,
+      "role": "HISTORYSERVER",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 393,
+      "request_id": 43,
+      "role": "DATANODE",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 385,
+      "request_id": 43,
+      "role": "NAMENODE",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 390,
+      "request_id": 43,
+      "role": "APP_TIMELINE_SERVER",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "DISABLE_SECURITY",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 417,
+      "request_id": 43,
+      "role": "AMBARI_SERVER_ACTION",
+      "role_command": "EXECUTE",
+      "custom_command_name": "org.apache.ambari.server.serveraction.kerberos.FinalizeKerberosServerAction",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 415,
+      "request_id": 43,
+      "role": "AMBARI_SERVER_ACTION",
+      "role_command": "EXECUTE",
+      "custom_command_name": "org.apache.ambari.server.serveraction.kerberos.DestroyPrincipalsServerAction",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 409,
+      "request_id": 43,
+      "role": "ZOOKEEPER_SERVER",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "STOP",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 408,
+      "request_id": 43,
+      "role": "ZOOKEEPER_SERVER",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "STOP",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 407,
+      "request_id": 43,
+      "role": "ZOOKEEPER_SERVER",
+      "role_command": "CUSTOM_COMMAND",
+      "custom_command_name": "STOP",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 416,
+      "request_id": 43,
+      "role": "AMBARI_SERVER_ACTION",
+      "role_command": "EXECUTE",
+      "custom_command_name": "org.apache.ambari.server.serveraction.kerberos.CleanupServerAction",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 411,
+      "request_id": 43,
+      "role": "AMBARI_SERVER_ACTION",
+      "role_command": "EXECUTE",
+      "custom_command_name": "org.apache.ambari.server.serveraction.kerberos.UpdateKerberosConfigsServerAction",
+      "status": "COMPLETED"
+    },
+    {
+      "task_id": 410,
+      "request_id": 43,
+      "role": "AMBARI_SERVER_ACTION",
+      "role_command": "EXECUTE",
+      "custom_command_name": "org.apache.ambari.server.serveraction.kerberos.PrepareDisableKerberosServerAction",
+      "status": "COMPLETED"
+    }
+  ],
+  "no_zookeeper_client_stop_tasks": true
+}

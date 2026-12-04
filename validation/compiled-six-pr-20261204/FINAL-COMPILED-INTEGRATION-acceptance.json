@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "completed_at": "2026-12-04T01:58:19.808136+00:00",
+  "source_head": "7a3a1721f2542fe7a9d0b6f965853746b7f2ce24",
+  "branch": "codex/six-pr-compiled-ranger-kerberos-20261204",
+  "cluster": {
+    "cluster_id": 2,
+    "cluster_name": "ranger_compat_cluster",
+    "security_type": "KERBEROS",
+    "version": "BIGTOP-3.3.0"
+  },
+  "hosts": [
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "host_name": "node1.rangercompat.apache.org",
+      "host_status": "HEALTHY",
+      "os_type": "redhat8"
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "host_name": "node2.rangercompat.apache.org",
+      "host_status": "HEALTHY",
+      "os_type": "redhat8"
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "host_name": "node3.rangercompat.apache.org",
+      "host_status": "HEALTHY",
+      "os_type": "redhat8"
+    }
+  ],
+  "component_state_counts": {
+    "STARTED": 20,
+    "INSTALLED": 24
+  },
+  "stale_configs": 0,
+  "active_requests": 0,
+  "plain_access_cases": 8,
+  "kerberos_access_cases": 12,
+  "native_audit_matches": 18,
+  "post_refresh": {
+    "hdfs": {
+      "allow": {
+        "schema_version": 1,
+        "operation_id": "final-compiled-hdfs-allow",
+        "kind": "hdfs",
+        "requested_username": "rgr_allow",
+        "target_path": "/ranger-enforcement/access.json",
+        "configured_authentication": "kerberos",
+        "authenticated_principal": "rgr_allow@RANGERCOMPAT.TEST",
+        "short_username": "rgr_allow",
+        "authentication_method": "KERBEROS",
+        "ticket_metadata": [
+          {
+            "client": "rgr_allow@RANGERCOMPAT.TEST",
+            "server": "krbtgt/RANGERCOMPAT.TEST@RANGERCOMPAT.TEST",
+            "expires_at_ms": 1796435792000,
+            "current": true
+          }
+        ],
+        "content": "{\"marker\": \"owned-ranger33-enforcement\"}",
+        "success": true
+      },
+      "deny": {
+        "schema_version": 1,
+        "operation_id": "final-compiled-hdfs-deny",
+        "kind": "hdfs",
+        "requested_username": "rgr_deny",
+        "target_path": "/ranger-enforcement/access.json",
+        "configured_authentication": "kerberos",
+        "authenticated_principal": "rgr_deny@RANGERCOMPAT.TEST",
+        "short_username": "rgr_deny",
+        "authentication_method": "KERBEROS",
+        "ticket_metadata": [
+          {
+            "client": "rgr_deny@RANGERCOMPAT.TEST",
+            "server": "krbtgt/RANGERCOMPAT.TEST@RANGERCOMPAT.TEST",
+            "expires_at_ms": 1796435793000,
+            "current": true
+          }
+        ],
+        "success": false,
+        "exception_class": "org.apache.hadoop.security.AccessControlException",
+        "diagnostic": "org.apache.ranger.authorization.hadoop.exceptions.RangerAccessControlException: Permission denied: user=rgr_deny, access=READ, inode=\"/ranger-enforcement/access.json\"\n\tat org.apache.hadoop.hdfs.server.namenode.FSPermissionChecker.checkPermission(FSPermissionChecker.java:253)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirectory.checkPermission(FSDirectory.java:1943)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirectory.checkPermission(FSDirectory.java:1927)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirectory.checkPathAccess(FSDirectory.java:1877)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirStatAndListingOp.getBlockLocations(FSDirStatAndListingOp.java:158)\n\tat org.apache.hadoop.hdfs.server.namenode.FSNamesystem.getBlockLocations(FSNamesystem.java:2124)\n\tat org.apache.hadoop.hdfs.server.namenode.NameNodeRpcServer.getBlockLocations(NameNodeRpcServer.java:770)\n\tat org.apache.hadoop.hdfs.protocolPB.ClientNamenodeProtocolServerSideTranslatorPB.getBlockLocations(ClientNamenodeProtocolServerSideTranslatorPB.java:460)\n\tat org.apache.hadoop.hdfs.protocol.proto.ClientNamenodeProtocolProtos$ClientNamenodeProtocol$2.callBlockingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:621)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:589)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:573)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1227)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1094)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1017)\n\tat java.base/java.security.AccessController.doPrivileged(AccessController.java:712)\n\tat java.base/javax.security.auth.Subject.doAs(Subject.java:439)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1899)\n\tat org.apache.hadoop.ipc.Server$Handler.run(Server.java:3048)\nCaused by: org.apache.ranger.authorization.hadoop.exceptions.RangerAccessControlException: Permission denied: user=rgr_deny, access=READ, inode=\"/ranger-enforcement/access.json\"\n\tat org.apache.ranger.authorization.hadoop.RangerHdfsAuthorizer$RangerAccessControlEnforcer.checkRangerPermission(RangerHdfsAuthorizer.java:502)\n\tat org.apache.ranger.authorization.hadoop.RangerHdfsAuthorizer$RangerAccessControlEnforcer.checkPermissionWithContext(RangerHdfsAuthorizer.java:232)\n\tat org.apache.hadoop.hdfs.server.namenode.FSPermissionChecker.checkPermission(FSPermissionChecker.java:240)\n\t... 18 more\n",
+        "remote_exception_class": "org.apache.hadoop.security.AccessControlException",
+        "cause_classes": [
+          "org.apache.hadoop.security.AccessControlException",
+          "org.apache.hadoop.ipc.RemoteException"
+        ]
+      }
+    },
+    "hive": {
+      "allow": {
+        "schema_version": 1,
+        "operation_id": "final-compiled-hive-allow",
+        "kind": "hive",
+        "requested_username": "rgr_allow",
+        "target_path": "/ranger-enforcement/access.json",
+        "configured_authentication": "kerberos",
+        "authenticated_principal": "rgr_allow@RANGERCOMPAT.TEST",
+        "short_username": "rgr_allow",
+        "authentication_method": "KERBEROS",
+        "ticket_metadata": [
+          {
+            "client": "rgr_allow@RANGERCOMPAT.TEST",
+            "server": "krbtgt/RANGERCOMPAT.TEST@RANGERCOMPAT.TEST",
+            "expires_at_ms": 1796435794000,
+            "current": true
+          }
+        ],
+        "rows": [
+          [
+            "7"
+          ]
+        ],
+        "success": true
+      },
+      "deny": {
+        "schema_version": 1,
+        "operation_id": "final-compiled-hive-deny",
+        "kind": "hive",
+        "requested_username": "rgr_deny",
+        "target_path": "/ranger-enforcement/access.json",
+        "configured_authentication": "kerberos",
+        "authenticated_principal": "rgr_deny@RANGERCOMPAT.TEST",
+        "short_username": "rgr_deny",
+        "authentication_method": "KERBEROS",
+        "ticket_metadata": [
+          {
+            "client": "rgr_deny@RANGERCOMPAT.TEST",
+            "server": "krbtgt/RANGERCOMPAT.TEST@RANGERCOMPAT.TEST",
+            "expires_at_ms": 1796435796000,
+            "current": true
+          }
+        ],
+        "success": false,
+        "exception_class": "java.lang.reflect.UndeclaredThrowableException",
+        "sql_state": "42000",
+        "error_code": 0,
+        "cause_classes": [
+          "java.lang.reflect.UndeclaredThrowableException",
+          "org.apache.hive.service.cli.HiveSQLException",
+          "org.apache.hive.service.cli.HiveSQLException",
+          "org.apache.hadoop.hive.ql.security.authorization.plugin.HiveAccessControlException"
+        ]
+      }
+    }
+  },
+  "ranger_binary_version": "2.4.0-1.el8",
+  "ranger_stack_advertised_version": "2.6.0-1",
+  "rpm_rebuilt": false,
+  "compiled_directory_assemblies_deployed": true,
+  "nodemanager_supervised": true,
+  "nodemanager_manual_bootstrap": false,
+  "nodemanager_disk_threshold": 98.0,
+  "refreshed_kerberos_alerts": [
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "definition_id": 34,
+      "definition_name": "yarn_resourcemanager_rpc_latency",
+      "host_name": "node1.rangercompat.apache.org",
+      "id": 51,
+      "latest_timestamp": 1796349173175,
+      "service_name": "YARN",
+      "state": "OK",
+      "text": "Average Queue Time:[0.0], Average Processing Time:[0.0]"
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "definition_id": 31,
+      "definition_name": "yarn_resourcemanager_cpu",
+      "host_name": "node1.rangercompat.apache.org",
+      "id": 52,
+      "latest_timestamp": 1796349473286,
+      "service_name": "YARN",
+      "state": "OK",
+      "text": "20 CPU, load 0.0%"
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "definition_id": 32,
+      "definition_name": "ats_hbase",
+      "host_name": "node1.rangercompat.apache.org",
+      "id": 54,
+      "latest_timestamp": 1796349173095,
+      "service_name": "YARN",
+      "state": "OK",
+      "text": "ATS embedded HBase is running on node1.rangercompat.apache.org"
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "definition_id": 25,
+      "definition_name": "mapreduce_history_server_rpc_latency",
+      "host_name": "node2.rangercompat.apache.org",
+      "id": 56,
+      "latest_timestamp": 1796349181521,
+      "service_name": "MAPREDUCE2",
+      "state": "OK",
+      "text": "Average Queue Time:[0.0], Average Processing Time:[0.0]"
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "definition_id": 26,
+      "definition_name": "mapreduce_history_server_cpu",
+      "host_name": "node2.rangercompat.apache.org",
+      "id": 57,
+      "latest_timestamp": 1796349181588,
+      "service_name": "MAPREDUCE2",
+      "state": "OK",
+      "text": "20 CPU, load 0.0%"
+    }
+  ],
+  "alert_observation_after_completed_activation_request": 48,
+  "manual_run_now_requested": true,
+  "run_now_batch_correlation_available": false,
+  "alert_counts": {
+    "CRITICAL": 7,
+    "OK": 61,
+    "UNKNOWN": 1
+  },
+  "remaining_alerts": [
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "definition_id": 3,
+      "definition_name": "datanode_storage_percent",
+      "host_name": null,
+      "id": 42,
+      "latest_timestamp": 1796348884604,
+      "service_name": "HDFS",
+      "state": "CRITICAL",
+      "text": "affected: [3], total: [3]"
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "definition_id": 45,
+      "definition_name": "ambari_agent_disk_usage",
+      "host_name": "node1.rangercompat.apache.org",
+      "id": 4,
+      "latest_timestamp": 1796349473333,
+      "service_name": "AMBARI",
+      "state": "CRITICAL",
+      "text": "Capacity Used: [92.61%, 909.7 GB], Capacity Total: [982.2 GB], path=/usr/bigtop"
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "definition_id": 21,
+      "definition_name": "datanode_storage",
+      "host_name": "node1.rangercompat.apache.org",
+      "id": 34,
+      "latest_timestamp": 1796349473215,
+      "service_name": "HDFS",
+      "state": "CRITICAL",
+      "text": "Remaining Capacity:[22187877208], Total Capacity:[97% Used, 859460023296]"
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "definition_id": 51,
+      "definition_name": "ranger_admin_password_check",
+      "host_name": "node1.rangercompat.apache.org",
+      "id": 107,
+      "latest_timestamp": 1796295876075,
+      "service_name": "RANGER",
+      "state": "UNKNOWN",
+      "text": "This alert will get skipped for Ranger Admin on kerberos env"
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "definition_id": 45,
+      "definition_name": "ambari_agent_disk_usage",
+      "host_name": "node2.rangercompat.apache.org",
+      "id": 102,
+      "latest_timestamp": 1796349421433,
+      "service_name": "AMBARI",
+      "state": "CRITICAL",
+      "text": "Capacity Used: [92.61%, 909.7 GB], Capacity Total: [982.2 GB], path=/usr/bigtop"
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "definition_id": 21,
+      "definition_name": "datanode_storage",
+      "host_name": "node2.rangercompat.apache.org",
+      "id": 45,
+      "latest_timestamp": 1796349481531,
+      "service_name": "HDFS",
+      "state": "CRITICAL",
+      "text": "Remaining Capacity:[22187066200], Total Capacity:[97% Used, 859460023296]"
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "definition_id": 45,
+      "definition_name": "ambari_agent_disk_usage",
+      "host_name": "node3.rangercompat.apache.org",
+      "id": 104,
+      "latest_timestamp": 1796349474050,
+      "service_name": "AMBARI",
+      "state": "CRITICAL",
+      "text": "Capacity Used: [92.61%, 909.7 GB], Capacity Total: [982.2 GB], path=/usr/bigtop"
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "definition_id": 21,
+      "definition_name": "datanode_storage",
+      "host_name": "node3.rangercompat.apache.org",
+      "id": 39,
+      "latest_timestamp": 1796349474162,
+      "service_name": "HDFS",
+      "state": "CRITICAL",
+      "text": "Remaining Capacity:[22187410264], Total Capacity:[97% Used, 859460023296]"
+    }
+  ]
+}

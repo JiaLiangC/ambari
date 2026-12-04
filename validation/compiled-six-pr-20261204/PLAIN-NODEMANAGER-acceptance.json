@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "mode": "plain",
+  "nodes": {
+    "node1.rangercompat.apache.org": {
+      "schema_version": 1,
+      "hadoop_authentication": "simple",
+      "recovery_dir": "/var/log/hadoop-yarn/nodemanager/recovery-state",
+      "recovery_uid": 994,
+      "native_current_uid": 994,
+      "database_inode": 2499887,
+      "supervised": true,
+      "disk_threshold": "98.0",
+      "security_marker_present": false,
+      "process": {
+        "pid": 50930,
+        "uid": 994,
+        "bootstrap_override": false
+      }
+    },
+    "node2.rangercompat.apache.org": {
+      "schema_version": 1,
+      "hadoop_authentication": "simple",
+      "recovery_dir": "/var/log/hadoop-yarn/nodemanager/recovery-state",
+      "recovery_uid": 994,
+      "native_current_uid": 994,
+      "database_inode": 2497516,
+      "supervised": true,
+      "disk_threshold": "98.0",
+      "security_marker_present": false,
+      "process": {
+        "pid": 39557,
+        "uid": 994,
+        "bootstrap_override": false
+      }
+    },
+    "node3.rangercompat.apache.org": {
+      "schema_version": 1,
+      "hadoop_authentication": "simple",
+      "recovery_dir": "/var/log/hadoop-yarn/nodemanager/recovery-state",
+      "recovery_uid": 994,
+      "native_current_uid": 994,
+      "database_inode": 2497472,
+      "supervised": true,
+      "disk_threshold": "98.0",
+      "security_marker_present": false,
+      "process": {
+        "pid": 33935,
+        "uid": 994,
+        "bootstrap_override": false
+      }
+    }
+  },
+  "rm_nodes": [
+    {
+      "id": "node3.rangercompat.apache.org:45454",
+      "state": "RUNNING"
+    },
+    {
+      "id": "node2.rangercompat.apache.org:45454",
+      "state": "RUNNING"
+    },
+    {
+      "id": "node1.rangercompat.apache.org:45454",
+      "state": "RUNNING"
+    }
+  ],
+  "manual_recovery_bootstrap": false,
+  "disk_threshold_restored_to_default": 98.0
+}

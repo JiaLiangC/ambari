@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "nodes": {
+    "node1.rangercompat.apache.org": {
+      "pid_file": "/var/run/hadoop/hdfs/hadoop-hdfs-root-datanode.pid",
+      "pid": 65678,
+      "pid_file_owner": "root",
+      "process_user": "hdfs",
+      "datanode_token_present": true
+    },
+    "node2.rangercompat.apache.org": {
+      "pid_file": "/var/run/hadoop/hdfs/hadoop-hdfs-root-datanode.pid",
+      "pid": 50019,
+      "pid_file_owner": "root",
+      "process_user": "hdfs",
+      "datanode_token_present": true
+    },
+    "node3.rangercompat.apache.org": {
+      "pid_file": "/var/run/hadoop/hdfs/hadoop-hdfs-root-datanode.pid",
+      "pid": 49124,
+      "pid_file_owner": "root",
+      "process_user": "hdfs",
+      "datanode_token_present": true
+    }
+  }
+}

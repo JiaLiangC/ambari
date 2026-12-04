@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "source_head": "7a3a1721f2542fe7a9d0b6f965853746b7f2ce24",
+  "installed_byte_checks": {
+    "ranger-compat-20261203-controller-1": {
+      "schema_version": 1,
+      "checked_files": 1352,
+      "missing": [],
+      "mismatched": []
+    },
+    "ranger-compat-20261203-node1-1": {
+      "schema_version": 1,
+      "checked_files": 1313,
+      "missing": [],
+      "mismatched": []
+    },
+    "ranger-compat-20261203-node2-1": {
+      "schema_version": 1,
+      "checked_files": 1313,
+      "missing": [],
+      "mismatched": []
+    },
+    "ranger-compat-20261203-node3-1": {
+      "schema_version": 1,
+      "checked_files": 1313,
+      "missing": [],
+      "mismatched": []
+    }
+  },
+  "server_process": {
+    "pid": 1671,
+    "main_class": "org.apache.ambari.server.controller.AmbariServer",
+    "new_jar_in_classpath": true
+  },
+  "hosts": [
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "host_name": "node1.rangercompat.apache.org",
+      "host_status": "UNHEALTHY",
+      "last_heartbeat_time": 1796348372876
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "host_name": "node2.rangercompat.apache.org",
+      "host_status": "UNHEALTHY",
+      "last_heartbeat_time": 1796348381376
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "host_name": "node3.rangercompat.apache.org",
+      "host_status": "UNHEALTHY",
+      "last_heartbeat_time": 1796348374040
+    }
+  ],
+  "excluded_mutable_cache_metadata": [
+    ".hash",
+    "__pycache__"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "kind": "hive",
+  "service": "ranger_compat_cluster_hive",
+  "policy_id": 14,
+  "policy_versions": {
+    "initial": 8,
+    "revoked": 9,
+    "restored": 10
+  },
+  "cases": [
+    {
+      "schema_version": 1,
+      "operation_id": "kerberos-hive-valid-allowed-user",
+      "kind": "hive",
+      "requested_username": "rgr_allow",
+      "target_path": "/ranger-enforcement/access.json",
+      "configured_authentication": "kerberos",
+      "authenticated_principal": "rgr_allow@RANGERCOMPAT.TEST",
+      "short_username": "rgr_allow",
+      "authentication_method": "KERBEROS",
+      "ticket_metadata": [
+        {
+          "client": "rgr_allow@RANGERCOMPAT.TEST",
+          "server": "krbtgt/RANGERCOMPAT.TEST@RANGERCOMPAT.TEST",
+          "expires_at_ms": 1796435523000,
+          "current": true
+        }
+      ],
+      "rows": [
+        [
+          "7"
+        ]
+      ],
+      "success": true
+    },
+    {
+      "schema_version": 1,
+      "operation_id": "kerberos-hive-valid-denied-user",
+      "kind": "hive",
+      "requested_username": "rgr_deny",
+      "target_path": "/ranger-enforcement/access.json",
+      "configured_authentication": "kerberos",
+      "authenticated_principal": "rgr_deny@RANGERCOMPAT.TEST",
+      "short_username": "rgr_deny",
+      "authentication_method": "KERBEROS",
+      "ticket_metadata": [
+        {
+          "client": "rgr_deny@RANGERCOMPAT.TEST",
+          "server": "krbtgt/RANGERCOMPAT.TEST@RANGERCOMPAT.TEST",
+          "expires_at_ms": 1796435525000,
+          "current": true
+        }
+      ],
+      "success": false,
+      "exception_class": "java.lang.reflect.UndeclaredThrowableException",
+      "sql_state": "42000",
+      "error_code": 0,
+      "cause_classes": [
+        "java.lang.reflect.UndeclaredThrowableException",
+        "org.apache.hive.service.cli.HiveSQLException",
+        "org.apache.hive.service.cli.HiveSQLException",
+        "org.apache.hadoop.hive.ql.security.authorization.plugin.HiveAccessControlException"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "operation_id": "kerberos-hive-no-ticket",
+      "kind": "hive",
+      "requested_username": "rgr_allow",
+      "target_path": "/ranger-enforcement/access.json",
+      "configured_authentication": "kerberos",
+      "authenticated_principal": "rgr_allow",
+      "short_username": "rgr_allow",
+      "authentication_method": "SIMPLE",
+      "ticket_metadata": [],
+      "missing_credential_gss_major": 13,
+      "success": false,
+      "exception_class": "java.lang.reflect.UndeclaredThrowableException",
+      "sql_state": " 08S01",
+      "error_code": 0,
+      "cause_classes": [
+        "java.lang.reflect.UndeclaredThrowableException",
+        "java.sql.SQLException",
+        "org.apache.thrift.transport.TTransportException"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "operation_id": "kerberos-hive-cannot-spoof-allowed-username",
+      "kind": "hive",
+      "requested_username": "rgr_allow",
+      "target_path": "/ranger-enforcement/access.json",
+      "configured_authentication": "kerberos",
+      "authenticated_principal": "rgr_deny@RANGERCOMPAT.TEST",
+      "short_username": "rgr_deny",
+      "authentication_method": "KERBEROS",
+      "ticket_metadata": [
+        {
+          "client": "rgr_deny@RANGERCOMPAT.TEST",
+          "server": "krbtgt/RANGERCOMPAT.TEST@RANGERCOMPAT.TEST",
+          "expires_at_ms": 1796435527000,
+          "current": true
+        }
+      ],
+      "success": false,
+      "exception_class": "java.lang.reflect.UndeclaredThrowableException",
+      "sql_state": "42000",
+      "error_code": 0,
+      "cause_classes": [
+        "java.lang.reflect.UndeclaredThrowableException",
+        "org.apache.hive.service.cli.HiveSQLException",
+        "org.apache.hive.service.cli.HiveSQLException",
+        "org.apache.hadoop.hive.ql.security.authorization.plugin.HiveAccessControlException"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "operation_id": "kerberos-hive-live-revocation-denies",
+      "kind": "hive",
+      "requested_username": "rgr_allow",
+      "target_path": "/ranger-enforcement/access.json",
+      "configured_authentication": "kerberos",
+      "authenticated_principal": "rgr_allow@RANGERCOMPAT.TEST",
+      "short_username": "rgr_allow",
+      "authentication_method": "KERBEROS",
+      "ticket_metadata": [
+        {
+          "client": "rgr_allow@RANGERCOMPAT.TEST",
+          "server": "krbtgt/RANGERCOMPAT.TEST@RANGERCOMPAT.TEST",
+          "expires_at_ms": 1796435530000,
+          "current": true
+        }
+      ],
+      "success": false,
+      "exception_class": "java.lang.reflect.UndeclaredThrowableException",
+      "sql_state": "42000",
+      "error_code": 0,
+      "cause_classes": [
+        "java.lang.reflect.UndeclaredThrowableException",
+        "org.apache.hive.service.cli.HiveSQLException",
+        "org.apache.hive.service.cli.HiveSQLException",
+        "org.apache.hadoop.hive.ql.security.authorization.plugin.HiveAccessControlException"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "operation_id": "kerberos-hive-live-restoration-allows",
+      "kind": "hive",
+      "requested_username": "rgr_allow",
+      "target_path": "/ranger-enforcement/access.json",
+      "configured_authentication": "kerberos",
+      "authenticated_principal": "rgr_allow@RANGERCOMPAT.TEST",
+      "short_username": "rgr_allow",
+      "authentication_method": "KERBEROS",
+      "ticket_metadata": [
+        {
+          "client": "rgr_allow@RANGERCOMPAT.TEST",
+          "server": "krbtgt/RANGERCOMPAT.TEST@RANGERCOMPAT.TEST",
+          "expires_at_ms": 1796435532000,
+          "current": true
+        }
+      ],
+      "rows": [
+        [
+          "7"
+        ]
+      ],
+      "success": true
+    }
+  ]
+}

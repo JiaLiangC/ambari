@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "mapping": {
+    "controller.rangercompat.apache.org": "192.168.48.3",
+    "node1.rangercompat.apache.org": "192.168.48.2",
+    "node2.rangercompat.apache.org": "192.168.48.4",
+    "node3.rangercompat.apache.org": "192.168.48.5"
+  },
+  "all_four_containers_verified": true,
+  "observations": {
+    "ranger-compat-20261203-controller-1": {
+      "controller.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.3"
+        ],
+        "reverse": "controller.rangercompat.apache.org"
+      },
+      "node1.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.2"
+        ],
+        "reverse": "node1.rangercompat.apache.org"
+      },
+      "node2.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.4"
+        ],
+        "reverse": "node2.rangercompat.apache.org"
+      },
+      "node3.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.5"
+        ],
+        "reverse": "node3.rangercompat.apache.org"
+      }
+    },
+    "ranger-compat-20261203-node1-1": {
+      "controller.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.3"
+        ],
+        "reverse": "controller.rangercompat.apache.org"
+      },
+      "node1.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.2"
+        ],
+        "reverse": "node1.rangercompat.apache.org"
+      },
+      "node2.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.4"
+        ],
+        "reverse": "node2.rangercompat.apache.org"
+      },
+      "node3.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.5"
+        ],
+        "reverse": "node3.rangercompat.apache.org"
+      }
+    },
+    "ranger-compat-20261203-node2-1": {
+      "controller.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.3"
+        ],
+        "reverse": "controller.rangercompat.apache.org"
+      },
+      "node1.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.2"
+        ],
+        "reverse": "node1.rangercompat.apache.org"
+      },
+      "node2.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.4"
+        ],
+        "reverse": "node2.rangercompat.apache.org"
+      },
+      "node3.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.5"
+        ],
+        "reverse": "node3.rangercompat.apache.org"
+      }
+    },
+    "ranger-compat-20261203-node3-1": {
+      "controller.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.3"
+        ],
+        "reverse": "controller.rangercompat.apache.org"
+      },
+      "node1.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.2"
+        ],
+        "reverse": "node1.rangercompat.apache.org"
+      },
+      "node2.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.4"
+        ],
+        "reverse": "node2.rangercompat.apache.org"
+      },
+      "node3.rangercompat.apache.org": {
+        "addresses": [
+          "192.168.48.5"
+        ],
+        "reverse": "node3.rangercompat.apache.org"
+      }
+    }
+  }
+}

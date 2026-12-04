@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "request_id": 43,
+  "completed_tasks": 33,
+  "configurations": {
+    "hadoop_auth": "simple",
+    "hive_auth": "NONE"
+  }
+}

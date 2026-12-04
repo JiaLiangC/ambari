@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "source_commit": "7a3a1721f2542fe7a9d0b6f965853746b7f2ce24",
+  "artifacts": [
+    {
+      "file": "/var/lib/libvirt/images/ambari-validation-20261204/source/ambari-server/target/ambari-server-3.1.0.0-SNAPSHOT-dist.tar.gz",
+      "size": 144208537,
+      "sha256": "4b4e6b6d38b2b32f531c44316d300ca4ca438da62846a9a88007ba30d2c28a9b"
+    },
+    {
+      "file": "/var/lib/libvirt/images/ambari-validation-20261204/source/ambari-agent/target/ambari-agent-3.1.0.0-SNAPSHOT.tar.gz",
+      "size": 41809397,
+      "sha256": "2606a89bb5168eebe2ee9f453e1dd9909cc1b2e36952c54ceb9e67bd44e544c2"
+    },
+    {
+      "file": "/var/lib/libvirt/images/ambari-validation-20261204/source/ambari-server/target/ambari-server-3.1.0.0-SNAPSHOT.jar",
+      "size": 28050270,
+      "sha256": "770bdd53af8f8ecf680474be74d9602c45436025c7678a5a57fa8ede2d8fb6a0"
+    }
+  ],
+  "rpm_built": false,
+  "existing_ui_assets_retained": true
+}

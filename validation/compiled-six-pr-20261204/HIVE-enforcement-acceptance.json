@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "service": "ranger_compat_cluster_hive",
+  "policy_id": 14,
+  "policy_versions": {
+    "initial": 6,
+    "revoked": 7,
+    "restored": 8
+  },
+  "started_at": "2026-12-04T01:42:25.439481+00:00",
+  "cases": [
+    {
+      "schema_version": 1,
+      "user": "rgr_allow",
+      "operation_id": "compiled-hive-plain-allowed",
+      "sql_sha256": "ea3ed3271aa992d6a589c4067021581e956be764808df9c3593919825fad1540",
+      "success": true,
+      "has_result": true,
+      "rows": [
+        [
+          "7"
+        ]
+      ]
+    },
+    {
+      "schema_version": 1,
+      "user": "rgr_deny",
+      "operation_id": "compiled-hive-plain-denied",
+      "sql_sha256": "ea3ed3271aa992d6a589c4067021581e956be764808df9c3593919825fad1540",
+      "success": false,
+      "exception_class": "org.apache.hive.service.cli.HiveSQLException",
+      "sql_state": "42000",
+      "error_code": 40000,
+      "diagnostic": "Error while compiling statement: FAILED: HiveAccessControlException Permission denied: user [rgr_deny] does not have [SELECT] privilege on [ranger33_authz/enforcement_data/*]"
+    },
+    {
+      "schema_version": 1,
+      "user": "rgr_allow",
+      "operation_id": "compiled-hive-plain-revoked",
+      "sql_sha256": "ea3ed3271aa992d6a589c4067021581e956be764808df9c3593919825fad1540",
+      "success": false,
+      "exception_class": "org.apache.hive.service.cli.HiveSQLException",
+      "sql_state": "42000",
+      "error_code": 40000,
+      "diagnostic": "Error while compiling statement: FAILED: HiveAccessControlException Permission denied: user [rgr_allow] does not have [SELECT] privilege on [ranger33_authz/enforcement_data/*]"
+    },
+    {
+      "schema_version": 1,
+      "user": "rgr_allow",
+      "operation_id": "compiled-hive-plain-restored",
+      "sql_sha256": "ea3ed3271aa992d6a589c4067021581e956be764808df9c3593919825fad1540",
+      "success": true,
+      "has_result": true,
+      "rows": [
+        [
+          "7"
+        ]
+      ]
+    }
+  ],
+  "authentication_mode": "NONE"
+}

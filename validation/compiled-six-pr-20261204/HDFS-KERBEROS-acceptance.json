@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "kind": "hdfs",
+  "service": "ranger_compat_cluster_hadoop",
+  "policy_id": 13,
+  "policy_versions": {
+    "initial": 8,
+    "revoked": 9,
+    "restored": 10
+  },
+  "cases": [
+    {
+      "schema_version": 1,
+      "operation_id": "kerberos-hdfs-valid-allowed-user",
+      "kind": "hdfs",
+      "requested_username": "rgr_allow",
+      "target_path": "/ranger-enforcement/access.json",
+      "configured_authentication": "kerberos",
+      "authenticated_principal": "rgr_allow@RANGERCOMPAT.TEST",
+      "short_username": "rgr_allow",
+      "authentication_method": "KERBEROS",
+      "ticket_metadata": [
+        {
+          "client": "rgr_allow@RANGERCOMPAT.TEST",
+          "server": "krbtgt/RANGERCOMPAT.TEST@RANGERCOMPAT.TEST",
+          "expires_at_ms": 1796435510000,
+          "current": true
+        }
+      ],
+      "content": "{\"marker\": \"owned-ranger33-enforcement\"}",
+      "success": true
+    },
+    {
+      "schema_version": 1,
+      "operation_id": "kerberos-hdfs-valid-denied-user",
+      "kind": "hdfs",
+      "requested_username": "rgr_deny",
+      "target_path": "/ranger-enforcement/access.json",
+      "configured_authentication": "kerberos",
+      "authenticated_principal": "rgr_deny@RANGERCOMPAT.TEST",
+      "short_username": "rgr_deny",
+      "authentication_method": "KERBEROS",
+      "ticket_metadata": [
+        {
+          "client": "rgr_deny@RANGERCOMPAT.TEST",
+          "server": "krbtgt/RANGERCOMPAT.TEST@RANGERCOMPAT.TEST",
+          "expires_at_ms": 1796435512000,
+          "current": true
+        }
+      ],
+      "success": false,
+      "exception_class": "org.apache.hadoop.security.AccessControlException",
+      "diagnostic": "org.apache.ranger.authorization.hadoop.exceptions.RangerAccessControlException: Permission denied: user=rgr_deny, access=READ, inode=\"/ranger-enforcement/access.json\"\n\tat org.apache.hadoop.hdfs.server.namenode.FSPermissionChecker.checkPermission(FSPermissionChecker.java:253)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirectory.checkPermission(FSDirectory.java:1943)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirectory.checkPermission(FSDirectory.java:1927)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirectory.checkPathAccess(FSDirectory.java:1877)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirStatAndListingOp.getBlockLocations(FSDirStatAndListingOp.java:158)\n\tat org.apache.hadoop.hdfs.server.namenode.FSNamesystem.getBlockLocations(FSNamesystem.java:2124)\n\tat org.apache.hadoop.hdfs.server.namenode.NameNodeRpcServer.getBlockLocations(NameNodeRpcServer.java:770)\n\tat org.apache.hadoop.hdfs.protocolPB.ClientNamenodeProtocolServerSideTranslatorPB.getBlockLocations(ClientNamenodeProtocolServerSideTranslatorPB.java:460)\n\tat org.apache.hadoop.hdfs.protocol.proto.ClientNamenodeProtocolProtos$ClientNamenodeProtocol$2.callBlockingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:621)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:589)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:573)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1227)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1094)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1017)\n\tat java.base/java.security.AccessController.doPrivileged(AccessController.java:712)\n\tat java.base/javax.security.auth.Subject.doAs(Subject.java:439)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1899)\n\tat org.apache.hadoop.ipc.Server$Handler.run(Server.java:3048)\nCaused by: org.apache.ranger.authorization.hadoop.exceptions.RangerAccessControlException: Permission denied: user=rgr_deny, access=READ, inode=\"/ranger-enforcement/access.json\"\n\tat org.apache.ranger.authorization.hadoop.RangerHdfsAuthorizer$RangerAccessControlEnforcer.checkRangerPermission(RangerHdfsAuthorizer.java:502)\n\tat org.apache.ranger.authorization.hadoop.RangerHdfsAuthorizer$RangerAccessControlEnforcer.checkPermissionWithContext(RangerHdfsAuthorizer.java:232)\n\tat org.apache.hadoop.hdfs.server.namenode.FSPermissionChecker.checkPermission(FSPermissionChecker.java:240)\n\t... 18 more\n",
+      "remote_exception_class": "org.apache.hadoop.security.AccessControlException",
+      "cause_classes": [
+        "org.apache.hadoop.security.AccessControlException",
+        "org.apache.hadoop.ipc.RemoteException"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "operation_id": "kerberos-hdfs-no-ticket",
+      "kind": "hdfs",
+      "requested_username": "rgr_allow",
+      "target_path": "/ranger-enforcement/access.json",
+      "configured_authentication": "kerberos",
+      "authenticated_principal": "rgr_allow",
+      "short_username": "rgr_allow",
+      "authentication_method": "SIMPLE",
+      "ticket_metadata": [],
+      "success": false,
+      "exception_class": "java.io.IOException",
+      "diagnostic": "DestHost:destPort node1.rangercompat.apache.org:8020 , LocalHost:localPort node3.rangercompat.apache.org/192.168.48.5:0. Failed on local exception: java.io.IOException: org.apache.hadoop.security.AccessControlException: Client cannot authenticate via:[TOKEN, KERBEROS]",
+      "cause_classes": [
+        "java.io.IOException",
+        "java.io.IOException",
+        "org.apache.hadoop.security.AccessControlException"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "operation_id": "kerberos-hdfs-cannot-spoof-allowed-username",
+      "kind": "hdfs",
+      "requested_username": "rgr_allow",
+      "target_path": "/ranger-enforcement/access.json",
+      "configured_authentication": "kerberos",
+      "authenticated_principal": "rgr_deny@RANGERCOMPAT.TEST",
+      "short_username": "rgr_deny",
+      "authentication_method": "KERBEROS",
+      "ticket_metadata": [
+        {
+          "client": "rgr_deny@RANGERCOMPAT.TEST",
+          "server": "krbtgt/RANGERCOMPAT.TEST@RANGERCOMPAT.TEST",
+          "expires_at_ms": 1796435515000,
+          "current": true
+        }
+      ],
+      "success": false,
+      "exception_class": "org.apache.hadoop.security.AccessControlException",
+      "diagnostic": "org.apache.ranger.authorization.hadoop.exceptions.RangerAccessControlException: Permission denied: user=rgr_deny, access=READ, inode=\"/ranger-enforcement/access.json\"\n\tat org.apache.hadoop.hdfs.server.namenode.FSPermissionChecker.checkPermission(FSPermissionChecker.java:253)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirectory.checkPermission(FSDirectory.java:1943)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirectory.checkPermission(FSDirectory.java:1927)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirectory.checkPathAccess(FSDirectory.java:1877)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirStatAndListingOp.getBlockLocations(FSDirStatAndListingOp.java:158)\n\tat org.apache.hadoop.hdfs.server.namenode.FSNamesystem.getBlockLocations(FSNamesystem.java:2124)\n\tat org.apache.hadoop.hdfs.server.namenode.NameNodeRpcServer.getBlockLocations(NameNodeRpcServer.java:770)\n\tat org.apache.hadoop.hdfs.protocolPB.ClientNamenodeProtocolServerSideTranslatorPB.getBlockLocations(ClientNamenodeProtocolServerSideTranslatorPB.java:460)\n\tat org.apache.hadoop.hdfs.protocol.proto.ClientNamenodeProtocolProtos$ClientNamenodeProtocol$2.callBlockingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:621)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:589)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:573)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1227)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1094)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1017)\n\tat java.base/java.security.AccessController.doPrivileged(AccessController.java:712)\n\tat java.base/javax.security.auth.Subject.doAs(Subject.java:439)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1899)\n\tat org.apache.hadoop.ipc.Server$Handler.run(Server.java:3048)\nCaused by: org.apache.ranger.authorization.hadoop.exceptions.RangerAccessControlException: Permission denied: user=rgr_deny, access=READ, inode=\"/ranger-enforcement/access.json\"\n\tat org.apache.ranger.authorization.hadoop.RangerHdfsAuthorizer$RangerAccessControlEnforcer.checkRangerPermission(RangerHdfsAuthorizer.java:502)\n\tat org.apache.ranger.authorization.hadoop.RangerHdfsAuthorizer$RangerAccessControlEnforcer.checkPermissionWithContext(RangerHdfsAuthorizer.java:232)\n\tat org.apache.hadoop.hdfs.server.namenode.FSPermissionChecker.checkPermission(FSPermissionChecker.java:240)\n\t... 18 more\n",
+      "remote_exception_class": "org.apache.hadoop.security.AccessControlException",
+      "cause_classes": [
+        "org.apache.hadoop.security.AccessControlException",
+        "org.apache.hadoop.ipc.RemoteException"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "operation_id": "kerberos-hdfs-live-revocation-denies",
+      "kind": "hdfs",
+      "requested_username": "rgr_allow",
+      "target_path": "/ranger-enforcement/access.json",
+      "configured_authentication": "kerberos",
+      "authenticated_principal": "rgr_allow@RANGERCOMPAT.TEST",
+      "short_username": "rgr_allow",
+      "authentication_method": "KERBEROS",
+      "ticket_metadata": [
+        {
+          "client": "rgr_allow@RANGERCOMPAT.TEST",
+          "server": "krbtgt/RANGERCOMPAT.TEST@RANGERCOMPAT.TEST",
+          "expires_at_ms": 1796435518000,
+          "current": true
+        }
+      ],
+      "success": false,
+      "exception_class": "org.apache.hadoop.security.AccessControlException",
+      "diagnostic": "org.apache.ranger.authorization.hadoop.exceptions.RangerAccessControlException: Permission denied: user=rgr_allow, access=READ, inode=\"/ranger-enforcement/access.json\"\n\tat org.apache.hadoop.hdfs.server.namenode.FSPermissionChecker.checkPermission(FSPermissionChecker.java:253)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirectory.checkPermission(FSDirectory.java:1943)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirectory.checkPermission(FSDirectory.java:1927)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirectory.checkPathAccess(FSDirectory.java:1877)\n\tat org.apache.hadoop.hdfs.server.namenode.FSDirStatAndListingOp.getBlockLocations(FSDirStatAndListingOp.java:158)\n\tat org.apache.hadoop.hdfs.server.namenode.FSNamesystem.getBlockLocations(FSNamesystem.java:2124)\n\tat org.apache.hadoop.hdfs.server.namenode.NameNodeRpcServer.getBlockLocations(NameNodeRpcServer.java:770)\n\tat org.apache.hadoop.hdfs.protocolPB.ClientNamenodeProtocolServerSideTranslatorPB.getBlockLocations(ClientNamenodeProtocolServerSideTranslatorPB.java:460)\n\tat org.apache.hadoop.hdfs.protocol.proto.ClientNamenodeProtocolProtos$ClientNamenodeProtocol$2.callBlockingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:621)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:589)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:573)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1227)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1094)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1017)\n\tat java.base/java.security.AccessController.doPrivileged(AccessController.java:712)\n\tat java.base/javax.security.auth.Subject.doAs(Subject.java:439)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1899)\n\tat org.apache.hadoop.ipc.Server$Handler.run(Server.java:3048)\nCaused by: org.apache.ranger.authorization.hadoop.exceptions.RangerAccessControlException: Permission denied: user=rgr_allow, access=READ, inode=\"/ranger-enforcement/access.json\"\n\tat org.apache.ranger.authorization.hadoop.RangerHdfsAuthorizer$RangerAccessControlEnforcer.checkRangerPermission(RangerHdfsAuthorizer.java:502)\n\tat org.apache.ranger.authorization.hadoop.RangerHdfsAuthorizer$RangerAccessControlEnforcer.checkPermissionWithContext(RangerHdfsAuthorizer.java:232)\n\tat org.apache.hadoop.hdfs.server.namenode.FSPermissionChecker.checkPermission(FSPermissionChecker.java:240)\n\t... 18 more\n",
+      "remote_exception_class": "org.apache.hadoop.security.AccessControlException",
+      "cause_classes": [
+        "org.apache.hadoop.security.AccessControlException",
+        "org.apache.hadoop.ipc.RemoteException"
+      ]
+    },
+    {
+      "schema_version": 1,
+      "operation_id": "kerberos-hdfs-live-restoration-allows",
+      "kind": "hdfs",
+      "requested_username": "rgr_allow",
+      "target_path": "/ranger-enforcement/access.json",
+      "configured_authentication": "kerberos",
+      "authenticated_principal": "rgr_allow@RANGERCOMPAT.TEST",
+      "short_username": "rgr_allow",
+      "authentication_method": "KERBEROS",
+      "ticket_metadata": [
+        {
+          "client": "rgr_allow@RANGERCOMPAT.TEST",
+          "server": "krbtgt/RANGERCOMPAT.TEST@RANGERCOMPAT.TEST",
+          "expires_at_ms": 1796435521000,
+          "current": true
+        }
+      ],
+      "content": "{\"marker\": \"owned-ranger33-enforcement\"}",
+      "success": true
+    }
+  ]
+}

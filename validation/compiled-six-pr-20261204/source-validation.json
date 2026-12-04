@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "issue": "AMBARI-26691",
+  "isolated_head": "f59b6b4608e94ae18dfda7d32fa777a4d1eaf58c",
+  "integration_head": "7a3a1721f2542fe7a9d0b6f965853746b7f2ce24",
+  "source_hashes_match": {
+    "ambari-server/src/main/java/org/apache/ambari/server/controller/KerberosHelperImpl.java": "8549c5185ca8eb234cbc728c319d8a2542c4b0b76cf0c79dd3f55a50fdf09a7c",
+    "ambari-server/src/main/resources/stacks/BIGTOP/3.2.0/services/HIVE/package/scripts/params.py": "b160abe3641eb84530cd7060c7250b17f0d5d3bd0fe0ac0b1eeef4550fcfef1c",
+    "ambari-server/src/test/java/org/apache/ambari/server/controller/KerberosHelperTest.java": "696d07620e9aefa37e05e319fe58f9a3d6326187ec2e0280bb7fb2f5438a445a",
+    "ambari-server/src/test/python/TestHiveConfigurationBigtop.py": "4826db6f2e301bb099153ee5855e314016ea8d1961417f1716c03a7b6ee7f830"
+  },
+  "focused_java": {
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "isolated_python_tests": 34,
+  "integrated_python_tests": 37,
+  "initial_six_pr_focused_python_tests": 116,
+  "checkstyle": "SUCCESS",
+  "ruff": "SUCCESS",
+  "full_rat_reactor": "SUCCESS"
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "request": {
+    "request_id": 48,
+    "status": "COMPLETED",
+    "tasks": {
+      "COMPLETED": 9
+    }
+  },
+  "realm": "RANGERCOMPAT.TEST",
+  "hadoop_auth": "kerberos",
+  "hive_auth": "KERBEROS"
+}

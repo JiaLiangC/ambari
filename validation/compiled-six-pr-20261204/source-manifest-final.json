@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "branch": "codex/six-pr-compiled-ranger-kerberos-20261204",
+  "head": "7a3a1721f2542fe7a9d0b6f965853746b7f2ce24",
+  "tree": "c38839d8ed5b16390a3e3234858dcc5209c41180",
+  "base": "fffc0b8e166e863a492516caa4ade0a7abaf5992",
+  "prs": {
+    "4278": {
+      "head": "d61f1f550683f401e013782b77c13733766769e4",
+      "included": true,
+      "url": "https://github.com/apache/ambari/pull/4278"
+    },
+    "4279": {
+      "head": "8987769b7ac58a865f76aff20065889afa8b65f9",
+      "included": true,
+      "url": "https://github.com/apache/ambari/pull/4279"
+    },
+    "4280": {
+      "head": "06d0db9e9c5cfa36f49025cc9d859716fd7db0c2",
+      "included": true,
+      "url": "https://github.com/apache/ambari/pull/4280"
+    },
+    "4281": {
+      "head": "fae251bcadcf2d80ce39aad4b387f6ceab0ee01e",
+      "included": true,
+      "url": "https://github.com/apache/ambari/pull/4281"
+    },
+    "4282": {
+      "head": "073ad97ba2ab56f17cc8d0ddd72ba9e5b1f8208f",
+      "included": true,
+      "url": "https://github.com/apache/ambari/pull/4282"
+    },
+    "4283": {
+      "head": "7204fa974fbef7472e425e00b8443eb41895ce63",
+      "included": true,
+      "url": "https://github.com/apache/ambari/pull/4283"
+    }
+  },
+  "source_clean": true,
+  "same_tree_as_previous_runtime_source": false,
+  "deployment_method": "Maven-built server/agent directory assemblies; no RPM rebuild",
+  "stable_component_rpms_rebuilt": false
+}

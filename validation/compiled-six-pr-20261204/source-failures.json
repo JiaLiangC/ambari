@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "requests": {
+    "40": [
+      {
+        "cluster_name": "ranger_compat_cluster",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 316,
+        "request_id": 40,
+        "role": "ZOOKEEPER_CLIENT",
+        "stage_id": 1,
+        "status": "FAILED",
+        "stderr": "Error: stop method isn't implemented"
+      },
+      {
+        "cluster_name": "ranger_compat_cluster",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 318,
+        "request_id": 40,
+        "role": "ZOOKEEPER_CLIENT",
+        "stage_id": 1,
+        "status": "FAILED",
+        "stderr": "Error: stop method isn't implemented"
+      },
+      {
+        "cluster_name": "ranger_compat_cluster",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 320,
+        "request_id": 40,
+        "role": "ZOOKEEPER_CLIENT",
+        "stage_id": 1,
+        "status": "FAILED",
+        "stderr": "Error: stop method isn't implemented"
+      }
+    ],
+    "44": [
+      {
+        "cluster_name": "ranger_compat_cluster",
+        "host_name": "node1.rangercompat.apache.org",
+        "id": 418,
+        "request_id": 44,
+        "role": "HCAT",
+        "stage_id": 0,
+        "status": "FAILED",
+        "stderr": "NoneType: None\n\nThe above exception was the cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.2.0/services/HIVE/package/scripts/hcat_client.py\", line 63, in <module>\n    HCatClient().execute()\n  File \"/usr/lib/ambari-agent/lib/resource_management/libraries/script/script.py\", line 388, in execute\n    method(env)\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.2.0/services/HIVE/package/scripts/hcat_client.py\", line 32, in install\n    import params\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.2.0/services/HIVE/package/scripts/params.py\", line 741, in <module>\n    raise Fail(\"ZooKeeper Kerberos service name contains unsafe characters\")\nresource_management.core.exceptions.Fail: ZooKeeper Kerberos service name contains unsafe characters"
+      },
+      {
+        "cluster_name": "ranger_compat_cluster",
+        "host_name": "node2.rangercompat.apache.org",
+        "id": 425,
+        "request_id": 44,
+        "role": "HCAT",
+        "stage_id": 0,
+        "status": "FAILED",
+        "stderr": "NoneType: None\n\nThe above exception was the cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.2.0/services/HIVE/package/scripts/hcat_client.py\", line 63, in <module>\n    HCatClient().execute()\n  File \"/usr/lib/ambari-agent/lib/resource_management/libraries/script/script.py\", line 388, in execute\n    method(env)\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.2.0/services/HIVE/package/scripts/hcat_client.py\", line 32, in install\n    import params\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.2.0/services/HIVE/package/scripts/params.py\", line 741, in <module>\n    raise Fail(\"ZooKeeper Kerberos service name contains unsafe characters\")\nresource_management.core.exceptions.Fail: ZooKeeper Kerberos service name contains unsafe characters"
+      },
+      {
+        "cluster_name": "ranger_compat_cluster",
+        "host_name": "node3.rangercompat.apache.org",
+        "id": 432,
+        "request_id": 44,
+        "role": "HCAT",
+        "stage_id": 0,
+        "status": "FAILED",
+        "stderr": "NoneType: None\n\nThe above exception was the cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.2.0/services/HIVE/package/scripts/hcat_client.py\", line 63, in <module>\n    HCatClient().execute()\n  File \"/usr/lib/ambari-agent/lib/resource_management/libraries/script/script.py\", line 388, in execute\n    method(env)\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.2.0/services/HIVE/package/scripts/hcat_client.py\", line 32, in install\n    import params\n  File \"/var/lib/ambari-agent/cache/stacks/BIGTOP/3.2.0/services/HIVE/package/scripts/params.py\", line 741, in <module>\n    raise Fail(\"ZooKeeper Kerberos service name contains unsafe characters\")\nresource_management.core.exceptions.Fail: ZooKeeper Kerberos service name contains unsafe characters"
+      }
+    ]
+  }
+}
