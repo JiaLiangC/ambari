@@ -130,7 +130,7 @@ def _stop_registry_dns_processes(params, status_params, keep_pid_file=None):
 
 
 @OsFamilyFuncImpl(os_family=OsFamilyImpl.DEFAULT)
-def service(componentName, action="start", serviceName="yarn", startup_options=()):
+def service(componentName, action="start", serviceName="yarn"):
   import params
   import status_params
 
@@ -165,7 +165,6 @@ def service(componentName, action="start", serviceName="yarn", startup_options=(
           "--daemon",
           "start",
           componentName,
-          *startup_options,
         ),
         user=spec["command_user"],
         environment=daemon_environment,

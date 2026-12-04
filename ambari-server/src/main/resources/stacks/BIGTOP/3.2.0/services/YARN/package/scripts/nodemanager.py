@@ -27,11 +27,7 @@ from resource_management.libraries.functions import stack_select
 from resource_management.libraries.functions.constants import StackFeature
 from resource_management.libraries.functions.stack_features import check_stack_feature
 from resource_management.core.logger import Logger
-from yarn import (
-  yarn,
-  nodemanager_recovery_startup_options,
-  complete_nodemanager_recovery_bootstrap,
-)
+from yarn import yarn
 from service import service
 from ambari_commons.os_family_impl import OsFamilyImpl
 import yarn_process_utils
@@ -52,10 +48,7 @@ class Nodemanager(Script):
 
     env.set_params(params)
     self.configure(env)  # FOR SECURITY
-    service(
-      "nodemanager", action="start", startup_options=nodemanager_recovery_startup_options()
-    )
-    complete_nodemanager_recovery_bootstrap()
+    service("nodemanager", action="start")
 
   def configure(self, env):
     import params

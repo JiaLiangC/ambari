@@ -21,7 +21,6 @@ Ambari Agent
 """
 
 # Python Imports
-import json
 import os
 import posixpath
 import pwd
@@ -410,74 +409,6 @@ def _current_nm_security_state(marker_dir, marker_file, legacy_marker_file):
   ):
     return True, True
   return False, False
-
-
-def _nm_recovery_bootstrap_record(params):
-  recovery_dir = _validate_local_service_directory(
-    InlineTemplate(params.yarn_nodemanager_recovery_dir).get_content(),
-    "yarn.nodemanager.recovery.dir",
-  )
-  return {
-    "version": 1,
-    "recovery_dir": recovery_dir,
-    "security_enabled": params.security_enabled,
-  }
-
-
-def _nm_recovery_bootstrap_marker(params):
-  if params.nm_security_marker_dir != "/var/lib/ambari-agent/data/yarn":
-    raise Fail("NodeManager recovery marker must use the Ambari Agent state directory")
-  return os.path.join(params.nm_security_marker_dir, "nm_recovery_bootstrap.json")
-
-
-def nodemanager_recovery_startup_options():
-  import params
-
-  marker = _nm_recovery_bootstrap_marker(params)
-  if not _trusted_nm_security_marker(marker, "NodeManager recovery bootstrap marker"):
-    return ()
-  try:
-    record = json.loads(sudo.read_file(marker))
-  except (ValueError, TypeError) as error:
-    raise Fail(f"Invalid NodeManager recovery bootstrap record: {error}")
-  expected = _nm_recovery_bootstrap_record(params)
-  if record != expected or type(record.get("security_enabled")) is not bool:
-    raise Fail("NodeManager recovery bootstrap record does not match this configuration")
-
-  store = _validate_local_service_directory(
-    os.path.join(expected["recovery_dir"], "yarn-nm-state"),
-    "NodeManager recovery database",
-  )
-  if sudo.path_lexists(store):
-    # Existing stores, including damaged ones, must use normal recovery.
-    return ()
-  yarn_site = params.config["configurations"]["yarn-site"]
-  if all(
-    str(yarn_site.get(key, "false")).strip().lower() == "true"
-    for key in (
-      "yarn.nodemanager.recovery.enabled",
-      "yarn.nodemanager.recovery.supervised",
-    )
-  ):
-    Logger.info("Initializing NodeManager recovery after a security-mode reset")
-    return ("-Dyarn.nodemanager.recovery.supervised=false",)
-  return ()
-
-
-def complete_nodemanager_recovery_bootstrap():
-  import params
-
-  marker = _nm_recovery_bootstrap_marker(params)
-  if not _trusted_nm_security_marker(marker, "NodeManager recovery bootstrap marker"):
-    return
-  current = _validate_local_service_file(
-    os.path.join(
-      _nm_recovery_bootstrap_record(params)["recovery_dir"], "yarn-nm-state", "CURRENT"
-    ),
-    "NodeManager recovery database CURRENT file",
-  )
-  if sudo.path_lexists(current) and stat.S_ISREG(sudo.lstat(current).st_mode):
-    File(marker, action="delete")
 
 
 def _open_directory(path, dir_fd=None):
@@ -1006,22 +937,6 @@ def setup_nodemanager():
         recovery_dir,
         "yarn.nodemanager.recovery.dir",
         params.yarn_user,
-      )
-      Directory(
-        params.nm_security_marker_dir,
-        owner="root",
-        group=params.user_group,
-        mode=0o750,
-        create_parents=True,
-      )
-      bootstrap_marker = _nm_recovery_bootstrap_marker(params)
-      _trusted_nm_security_marker(bootstrap_marker, "NodeManager recovery bootstrap marker")
-      File(
-        bootstrap_marker,
-        owner="root",
-        group=params.user_group,
-        mode=0o600,
-        content=json.dumps(_nm_recovery_bootstrap_record(params)),
       )
 
     if not params.security_enabled:
