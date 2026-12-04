@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "user": "rgr_readiness04",
+  "service": "owned_readiness04_hdfs",
+  "http_status": 400,
+  "response": {
+    "statusCode": 1
+  }
+}

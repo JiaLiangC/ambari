@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "requests": [
+    {
+      "request": {
+        "cluster_name": "ranger_compat_cluster",
+        "end_time": 1796291903337,
+        "id": 16,
+        "request_context": "Start Ranger 2.4 with maximum heap compatible with its native 1G initial heap",
+        "request_status": "FAILED",
+        "start_time": 1796291884171
+      },
+      "tasks": [
+        {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "START",
+          "end_time": 1796291901435,
+          "id": 106,
+          "request_id": 16,
+          "role": "RANGER_ADMIN",
+          "stage_id": 0,
+          "start_time": 1796291884175,
+          "status": "COMPLETED"
+        },
+        {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "START",
+          "end_time": 1796291903323,
+          "id": 107,
+          "request_id": 16,
+          "role": "RANGER_USERSYNC",
+          "stage_id": 1,
+          "start_time": 1796291902253,
+          "status": "FAILED"
+        }
+      ]
+    },
+    {
+      "request": {
+        "cluster_name": "ranger_compat_cluster",
+        "end_time": 1796292154531,
+        "id": 17,
+        "request_context": "Start Ranger UserSync with the required SSL keystore password",
+        "request_status": "FAILED",
+        "start_time": 1796292118767
+      },
+      "tasks": [
+        {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "START",
+          "end_time": 1796292154519,
+          "id": 108,
+          "request_id": 17,
+          "role": "RANGER_USERSYNC",
+          "stage_id": 0,
+          "start_time": 1796292118769,
+          "status": "FAILED"
+        }
+      ]
+    },
+    {
+      "request": {
+        "cluster_name": "ranger_compat_cluster",
+        "end_time": 1796292426525,
+        "id": 18,
+        "request_context": "Activate Ranger 2.4 HDFS/Hive authorizers on BIGTOP 3.3",
+        "request_status": "ABORTED",
+        "start_time": 1796292155184
+      },
+      "tasks": [
+        {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "end_time": 1796292426739,
+          "id": 109,
+          "request_id": 18,
+          "role": "NAMENODE",
+          "stage_id": 0,
+          "start_time": 1796292155188,
+          "status": "ABORTED"
+        },
+        {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "end_time": 1796292426511,
+          "id": 110,
+          "request_id": 18,
+          "role": "HIVE_SERVER",
+          "stage_id": 1,
+          "start_time": -1,
+          "status": "ABORTED"
+        }
+      ]
+    },
+    {
+      "request": {
+        "cluster_name": "ranger_compat_cluster",
+        "end_time": 1796292433070,
+        "id": 19,
+        "request_context": "Start native Ranger 2.4 UserSync with its required 1G initial heap",
+        "request_status": "COMPLETED",
+        "start_time": 1796292426529
+      },
+      "tasks": [
+        {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "START",
+          "end_time": 1796292433059,
+          "id": 111,
+          "request_id": 19,
+          "role": "RANGER_USERSYNC",
+          "stage_id": 0,
+          "start_time": 1796292426531,
+          "status": "COMPLETED"
+        }
+      ]
+    },
+    {
+      "request": {
+        "cluster_name": "ranger_compat_cluster",
+        "end_time": 1796292568703,
+        "id": 20,
+        "request_context": "Activate HDFS/Hive Ranger authorizers after native Ranger services are ready",
+        "request_status": "COMPLETED",
+        "start_time": 1796292501460
+      },
+      "tasks": [
+        {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "end_time": 1796292552041,
+          "id": 112,
+          "request_id": 20,
+          "role": "NAMENODE",
+          "stage_id": 0,
+          "start_time": 1796292501462,
+          "status": "COMPLETED"
+        },
+        {
+          "cluster_name": "ranger_compat_cluster",
+          "command": "CUSTOM_COMMAND",
+          "end_time": 1796292568683,
+          "id": 113,
+          "request_id": 20,
+          "role": "HIVE_SERVER",
+          "stage_id": 1,
+          "start_time": 1796292552559,
+          "status": "COMPLETED"
+        }
+      ]
+    }
+  ],
+  "finding": "Plugin activation request18 began after UserSync request17 had failed; successful UserSync startup occurred only in request19."
+}

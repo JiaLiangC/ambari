@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "original_request_id": 18,
+  "original_task_id": 109,
+  "diagnostic_stack": [
+    "java.lang.NullPointerException: null",
+    "\tat org.apache.ranger.biz.ServiceDBStore.populateDefaultPolicies(ServiceDBStore.java:3364)",
+    "\tat org.apache.ranger.biz.ServiceDBStore.createDefaultPolicies(ServiceDBStore.java:3280)",
+    "\tat org.apache.ranger.biz.ServiceDBStore.createService(ServiceDBStore.java:1580)",
+    "\tat org.apache.ranger.rest.ServiceREST.createService(ServiceREST.java:781)",
+    "\tat org.apache.ranger.rest.ServiceREST$$FastClassBySpringCGLIB$$92dab672.invoke(<generated>)"
+  ]
+}

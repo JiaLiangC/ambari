@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "user": "rgr_readiness04",
+  "local": {
+    "schema_version": 1,
+    "name": "rgr_readiness04",
+    "uid": 1007,
+    "gid": 100
+  },
+  "polls": [
+    {
+      "attempt": 0,
+      "elapsed_seconds": 0.2,
+      "users": []
+    },
+    {
+      "attempt": 1,
+      "elapsed_seconds": 5.37,
+      "users": []
+    },
+    {
+      "attempt": 2,
+      "elapsed_seconds": 10.56,
+      "users": []
+    },
+    {
+      "attempt": 3,
+      "elapsed_seconds": 15.73,
+      "users": []
+    },
+    {
+      "attempt": 4,
+      "elapsed_seconds": 20.9,
+      "users": []
+    },
+    {
+      "attempt": 5,
+      "elapsed_seconds": 26.07,
+      "users": []
+    },
+    {
+      "attempt": 6,
+      "elapsed_seconds": 31.24,
+      "users": []
+    },
+    {
+      "attempt": 7,
+      "elapsed_seconds": 36.4,
+      "users": []
+    },
+    {
+      "attempt": 8,
+      "elapsed_seconds": 41.56,
+      "users": []
+    },
+    {
+      "attempt": 9,
+      "elapsed_seconds": 46.73,
+      "users": []
+    },
+    {
+      "attempt": 10,
+      "elapsed_seconds": 51.9,
+      "users": [
+        {
+          "id": 29,
+          "createDate": "2026-12-04T00:57:15Z",
+          "updateDate": "2026-12-04T00:57:15Z",
+          "owner": "rangerusersync",
+          "updatedBy": "rangerusersync",
+          "name": "rgr_readiness04",
+          "firstName": "rgr_readiness04",
+          "password": "*****",
+          "description": "rgr_readiness04 - add from Unix box",
+          "groupIdList": [
+            15
+          ],
+          "groupNameList": [
+            "users"
+          ],
+          "status": 1,
+          "isVisible": 1,
+          "userSource": 1,
+          "userRoleList": [
+            "ROLE_USER"
+          ],
+          "otherAttributes": "{\"sync_source\":\"Unix\",\"full_name\":\"rgr_readiness04\",\"original_name\":\"rgr_readiness04\"}",
+          "syncSource": "Unix"
+        }
+      ]
+    }
+  ],
+  "before_http_status": 400,
+  "before_response": {
+    "statusCode": 1
+  },
+  "after_http_status": 200,
+  "created_service": {
+    "id": 31,
+    "name": "owned_readiness04_hdfs"
+  },
+  "configured_sync_interval_ms": "60000"
+}

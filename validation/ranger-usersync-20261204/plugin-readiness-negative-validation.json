@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "failed_usersync_rejected_before_ranger_api": true,
+  "real_cluster_not_modified": true
+}

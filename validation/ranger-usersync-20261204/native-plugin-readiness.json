@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "ready": true,
+  "components": [
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "component_name": "RANGER_ADMIN",
+      "host_name": "node1.rangercompat.apache.org",
+      "state": "STARTED"
+    },
+    {
+      "cluster_name": "ranger_compat_cluster",
+      "component_name": "RANGER_USERSYNC",
+      "host_name": "node1.rangercompat.apache.org",
+      "state": "STARTED"
+    }
+  ],
+  "required_users": [
+    "ambari-qa",
+    "hdfs",
+    "hive"
+  ],
+  "observed_users": [
+    {
+      "id": 21,
+      "name": "ambari-qa",
+      "status": 1,
+      "userSource": 1,
+      "syncSource": "Unix"
+    },
+    {
+      "id": 22,
+      "name": "hdfs",
+      "status": 1,
+      "userSource": 1,
+      "syncSource": "Unix"
+    },
+    {
+      "id": 10,
+      "name": "hive",
+      "status": 1,
+      "userSource": 1,
+      "syncSource": "Unix"
+    }
+  ],
+  "missing_users": []
+}
