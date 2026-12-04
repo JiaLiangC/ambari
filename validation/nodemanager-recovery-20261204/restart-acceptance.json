@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "request": {
+    "request_id": 35,
+    "status": "COMPLETED",
+    "tasks": {
+      "COMPLETED": 1
+    }
+  },
+  "native": {
+    "schema_version": 1,
+    "process": {
+      "pid": 1577349,
+      "uid": 994,
+      "bootstrap_option": false
+    },
+    "rendered_supervised": true,
+    "native_current_present": true,
+    "database_directory_inode": 2497523,
+    "bootstrap_marker_present": false
+  },
+  "rm_nodes": [
+    {
+      "rack": "/default-rack",
+      "state": "UNHEALTHY",
+      "id": "node3.rangercompat.apache.org:45454",
+      "nodeHostName": "node3.rangercompat.apache.org",
+      "nodeHTTPAddress": "node3.rangercompat.apache.org:8042",
+      "lastHealthUpdate": 1796345393575,
+      "version": "3.3.6",
+      "healthReport": "1/1 local-dirs usable space is below configured utilization percentage/no more usable space [ /data/volume1/yarn/local : used space above threshold of 99.5% ] ; 1/1 log-dirs usable space is below configured utilization percentage/no more usable space [ /data/volume1/yarn/log : used space above threshold of 99.5% ] ",
+      "numContainers": 0,
+      "usedMemoryMB": 0,
+      "availMemoryMB": 0,
+      "usedVirtualCores": 0,
+      "availableVirtualCores": 0,
+      "memUtilization": 0.0,
+      "cpuUtilization": 0.0,
+      "numRunningOpportContainers": 0,
+      "usedMemoryOpportGB": 0,
+      "usedVirtualCoresOpport": 0,
+      "numQueuedContainers": 0,
+      "allocationTags": {},
+      "resourceUtilization": {
+        "nodePhysicalMemoryMB": 34267,
+        "nodeVirtualMemoryMB": 42375,
+        "nodeCPUUsage": 2.113333225250244,
+        "aggregatedContainersPhysicalMemoryMB": 0,
+        "aggregatedContainersVirtualMemoryMB": 0,
+        "containersCPUUsage": 0.0
+      },
+      "nodeAttributesInfo": {},
+      "totalResource": {
+        "memory": 1024,
+        "vCores": 1,
+        "resourceInformations": {
+          "resourceInformation": [
+            {
+              "attributes": {},
+              "maximumAllocation": 9223372036854775807,
+              "minimumAllocation": 0,
+              "name": "memory-mb",
+              "resourceType": "COUNTABLE",
+              "units": "Mi",
+              "value": 1024
+            },
+            {
+              "attributes": {},
+              "maximumAllocation": 9223372036854775807,
+              "minimumAllocation": 0,
+              "name": "vcores",
+              "resourceType": "COUNTABLE",
+              "units": "",
+              "value": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rack": "/default-rack",
+      "state": "UNHEALTHY",
+      "id": "node2.rangercompat.apache.org:45454",
+      "nodeHostName": "node2.rangercompat.apache.org",
+      "nodeHTTPAddress": "node2.rangercompat.apache.org:8042",
+      "lastHealthUpdate": 1796345392271,
+      "version": "3.3.6",
+      "healthReport": "1/1 local-dirs usable space is below configured utilization percentage/no more usable space [ /data/volume1/yarn/local : used space above threshold of 99.5% ] ; 1/1 log-dirs usable space is below configured utilization percentage/no more usable space [ /data/volume1/yarn/log : used space above threshold of 99.5% ] ",
+      "numContainers": 0,
+      "usedMemoryMB": 0,
+      "availMemoryMB": 0,
+      "usedVirtualCores": 0,
+      "availableVirtualCores": 0,
+      "memUtilization": 0.0,
+      "cpuUtilization": 0.0,
+      "numRunningOpportContainers": 0,
+      "usedMemoryOpportGB": 0,
+      "usedVirtualCoresOpport": 0,
+      "numQueuedContainers": 0,
+      "allocationTags": {},
+      "resourceUtilization": {
+        "nodePhysicalMemoryMB": 34226,
+        "nodeVirtualMemoryMB": 42335,
+        "nodeCPUUsage": 1.8633332252502441,
+        "aggregatedContainersPhysicalMemoryMB": 0,
+        "aggregatedContainersVirtualMemoryMB": 0,
+        "containersCPUUsage": 0.0
+      },
+      "nodeAttributesInfo": {},
+      "totalResource": {
+        "memory": 1024,
+        "vCores": 1,
+        "resourceInformations": {
+          "resourceInformation": [
+            {
+              "attributes": {},
+              "maximumAllocation": 9223372036854775807,
+              "minimumAllocation": 0,
+              "name": "memory-mb",
+              "resourceType": "COUNTABLE",
+              "units": "Mi",
+              "value": 1024
+            },
+            {
+              "attributes": {},
+              "maximumAllocation": 9223372036854775807,
+              "minimumAllocation": 0,
+              "name": "vcores",
+              "resourceType": "COUNTABLE",
+              "units": "",
+              "value": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rack": "/default-rack",
+      "state": "UNHEALTHY",
+      "id": "node1.rangercompat.apache.org:45454",
+      "nodeHostName": "node1.rangercompat.apache.org",
+      "nodeHTTPAddress": "node1.rangercompat.apache.org:8042",
+      "lastHealthUpdate": 1796345421310,
+      "version": "3.3.6",
+      "healthReport": "1/1 local-dirs usable space is below configured utilization percentage/no more usable space [ /data/volume1/yarn/local : used space above threshold of 99.5% ] ; 1/1 log-dirs usable space is below configured utilization percentage/no more usable space [ /data/volume1/yarn/log : used space above threshold of 99.5% ] ",
+      "numContainers": 0,
+      "usedMemoryMB": 0,
+      "availMemoryMB": 0,
+      "usedVirtualCores": 0,
+      "availableVirtualCores": 0,
+      "memUtilization": 0.0,
+      "cpuUtilization": 0.0,
+      "numRunningOpportContainers": 0,
+      "usedMemoryOpportGB": 0,
+      "usedVirtualCoresOpport": 0,
+      "numQueuedContainers": 0,
+      "allocationTags": {},
+      "resourceUtilization": {
+        "nodePhysicalMemoryMB": 34226,
+        "nodeVirtualMemoryMB": 42334,
+        "nodeCPUUsage": 1.8666666746139526,
+        "aggregatedContainersPhysicalMemoryMB": 0,
+        "aggregatedContainersVirtualMemoryMB": 0,
+        "containersCPUUsage": 0.0
+      },
+      "nodeAttributesInfo": {},
+      "totalResource": {
+        "memory": 1024,
+        "vCores": 1,
+        "resourceInformations": {
+          "resourceInformation": [
+            {
+              "attributes": {},
+              "maximumAllocation": 9223372036854775807,
+              "minimumAllocation": 0,
+              "name": "memory-mb",
+              "resourceType": "COUNTABLE",
+              "units": "Mi",
+              "value": 1024
+            },
+            {
+              "attributes": {},
+              "maximumAllocation": 9223372036854775807,
+              "minimumAllocation": 0,
+              "name": "vcores",
+              "resourceType": "COUNTABLE",
+              "units": "",
+              "value": 1
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "desired_supervised": true,
+  "scenario": "normal-supervised-restart",
+  "cluster_healthy": false
+}

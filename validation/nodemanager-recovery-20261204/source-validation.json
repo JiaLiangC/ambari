@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "issue": "AMBARI-26690",
+  "isolated_source_head": "7204fa974fbef7472e425e00b8443eb41895ce63",
+  "base": "fffc0b8e166e863a492516caa4ade0a7abaf5992",
+  "runtime_integration_head": "2b5230e1d87216415dbeaad154906ccf1ec8d669",
+  "focused_tests": {
+    "count": 199,
+    "result": "PASSED",
+    "command": "PYTHONPATH=ambari-common/src/main/python:ambari-common/src/test/python:ambari-server/src/main/resources/stacks:ambari-server/src/test/python python3 -m unittest -q TestNodeManagerRecoveryDirectory TestYarnBigtopWorkflows TestYarnBigtopLifecycle TestYarnBigtopConfig"
+  },
+  "ruff": "PASSED",
+  "rat_reactor": {
+    "result": "SUCCESS",
+    "command": "mvn -B -DskipTests apache-rat:check"
+  },
+  "runtime_files": {
+    "yarn.py": "69b86766d179415013c899371ebb43296a9096b3431ff8c9169999e658810a7e",
+    "nodemanager.py": "e184bd046bc770cdc434a7c43c958446f6e1404d3291cbcc6ae2859f9450cfa0",
+    "service.py": "222132587c2cb498e23e8702cd18920a090a6d5dacae44800ecf535e27ee5acc"
+  },
+  "no_rpm_rebuild": true
+}
